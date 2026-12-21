@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oman – Notre aventure à deux</title>
+<meta name="claude:search" content="Carnet de voyage interactif pour un road trip de onze jours à Oman en voiture de location, en boucle depuis Mascate. Compte à rebours, itinéraire jour par jour en cartes illustrées avec trajets, activités, restaurants, hébergements, conseils et liens Google Maps, liste de préparatifs à cocher. Style magazine de voyage haut de gamme, tons sable, bleu mer et olive.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#faf6ee,#0c1a24);--ink:light-dark(#1d2a30,#efe6d6);--mute:light-dark(#5d6860,#a9b2ad);
+--sand:light-dark(#ecdfc6,#1a2b36);--sand2:light-dark(#e2d1b0,#223644);--sea:light-dark(#0f3b57,#9fd0e4);--seaD:#0f3b57;
+--olive:light-dark(#5f6f2e,#b7c47e);--teal:light-dark(#11857d,#4cc6bb);--card:light-dark(#fffdf8,#12232f);--line:light-dark(#e3d7c1,#25394a);
+--sky1:light-dark(#f6e3c4,#0b1830);--sky2:light-dark(#cfe3ea,#24365a);--sun:light-dark(#fff3d6,#f4ecd2);
+--m1:light-dark(#d9c3a2,#33415e);--m2:light-dark(#b89772,#283550);--m3:light-dark(#8e6d4e,#1c2740);
+--w1:light-dark(#1c6f8f,#123458);--w2:light-dark(#0f3b57,#0a1e36);--dune:light-dark(#ead8b5,#2c3346);--wall:light-dark(#f3e6cf,#c9bfa6);--wallS:light-dark(#d8c29f,#8f866f);--palm:light-dark(#566a2a,#2d3b25)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+a{color:var(--sea)}
+.band{padding-block:clamp(36px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:8px;padding:0 max(4vw,16px);height:56px}
+nav b{font-family:Cormorant,serif;font-size:22px;font-weight:600;margin-right:auto;white-space:nowrap}
+nav a{text-decoration:none;color:var(--ink);font-size:15px;padding:12px 10px;border-radius:99px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:var(--sand)}
+@media(max-width:560px){nav b{display:none}nav .wrap{justify-content:space-between;gap:0}nav a{padding:12px 8px}}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+/* hero */
+.hero{position:relative;height:min(84svh,820px);min-height:600px;overflow:hidden;background:var(--sky1)}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .txt{position:absolute;left:0;right:0;top:0;padding:clamp(28px,6vw,72px) max(5vw,16px) 0}
+.hero h1{font-size:clamp(40px,6vw,80px);color:var(--seaD);max-width:16ch;letter-spacing:-.01em}
+:root[data-theme=dark] .hero h1{color:#f4ecd8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero h1{color:#f4ecd8}}
+.hero .sub{font-size:clamp(17px,2vw,21px);margin:16px 0 0;font-weight:500}
+.hero .names{font-family:Cormorant,serif;font-style:italic;font-size:clamp(22px,2.6vw,30px);margin-top:6px}
+.intro{background:var(--seaD);color:#f3ead8}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+@media(max-width:820px){.intro .wrap{grid-template-columns:minmax(0,1fr)}}
+.count{display:flex;gap:clamp(10px,2.5vw,26px);flex-wrap:wrap}
+.count div{text-align:center;min-width:64px}
+.count strong{display:block;font-family:Cormorant,serif;font-size:clamp(52px,8vw,88px);line-height:1;font-weight:500;color:#fff}
+.count span{font-size:14px;color:#c6d6db}
+.intro .lead{font-size:clamp(17px,1.7vw,19px);max-width:60ch;color:#e3e9e4}
+.intro h2{font-size:clamp(30px,3.6vw,44px);color:#fff;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:99px;background:#e9d7b4;color:#0f3b57;text-decoration:none;font-weight:600;margin-top:22px;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn:hover{background:#fff}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:28px;background:#ffffff26;border-radius:14px;overflow:hidden}
+.facts div{background:var(--seaD);padding:14px 12px}
+.facts b{display:block;font-family:Cormorant,serif;font-size:30px;font-weight:600;color:#fff;line-height:1.1}
+.facts span{font-size:14px;color:#c6d6db}
+@media(max-width:480px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* section heads */
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.head h2{font-size:clamp(34px,4.6vw,52px)}
+.head p{max-width:52ch;margin:0;color:var(--mute)}
+/* loop */
+.loop{background:var(--sand)}
+.loopgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:820px){.loopgrid{grid-template-columns:minmax(0,1fr)}}
+.loopsvg{width:100%;height:auto;display:block}
+.stages{list-style:none;margin:0;padding:0}
+.stages li{display:grid;grid-template-columns:7.2em minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.stages .d{font-size:14px;color:var(--mute)}
+.stages .p{font-family:Cormorant,serif;font-size:23px;font-weight:600;line-height:1.1}
+.stages .n{display:flex;gap:4px}
+.stages .n i{width:14px;height:14px;border-radius:50%;background:var(--sea)}
+.stages .n em{font-style:normal;font-size:14px;color:var(--mute);margin-left:6px}
+/* days */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:thin;position:sticky;top:56px;z-index:10;background:var(--bg);margin-inline:-2px}
+.chips a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:10px 14px;font-size:14px;min-height:44px;display:flex;align-items:center;gap:6px;background:var(--card)}
+.chips a b{font-weight:600}
+.chips a:hover,.chips a.on{background:var(--seaD);color:#fff;border-color:var(--seaD)}
+.day{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-bottom:28px;box-shadow:0 20px 40px -30px #0f3b5740}
+.day.today{outline:3px solid var(--teal)}
+@media(max-width:860px){.day{grid-template-columns:minmax(0,1fr)}}
+.pic{position:relative;min-height:280px;background:var(--sky1)}
+.pic svg{position:absolute;inset:0;width:100%;height:100%}
+.pic .tag{position:absolute;left:16px;bottom:16px;right:16px;color:#fff;text-shadow:0 1px 12px #0008}
+.pic .tag .n{font-family:Cormorant,serif;font-size:64px;line-height:.9;font-weight:500}
+.pic .tag .w{font-size:15px;opacity:.95}
+.body{padding:clamp(20px,3vw,36px)}
+.body h3{font-size:clamp(28px,3vw,38px)}
+.where{color:var(--olive);font-weight:500;margin:6px 0 14px}
+.drive{display:flex;gap:10px;align-items:flex-start;background:var(--sand);border-radius:12px;padding:10px 14px;font-size:15px}
+.drive svg{flex:none;margin-top:3px}
+.body h4{font:600 13.5px Jost,sans-serif;color:var(--mute);margin:22px 0 8px;letter-spacing:.02em}
+.prog{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.prog li{position:relative;padding:0 0 10px 18px}
+.prog li::before{content:"";position:absolute;left:-6px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--card);border:2px solid var(--teal)}
+.prog li b{font-weight:600;color:var(--sea);margin-right:6px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 28px}
+@media(max-width:600px){.cols{grid-template-columns:minmax(0,1fr)}}
+.list{margin:0;padding-left:18px}.list li{margin-bottom:6px}
+.food li span,.stay li span{color:var(--mute);font-size:15px}
+.stay{background:color-mix(in srgb,var(--olive) 10%,transparent);border-radius:14px;padding:4px 16px 12px;margin-top:22px}
+.stay h4{margin-top:14px}
+.tips{font-size:15.5px}
+.maps{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.maps a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);text-decoration:none;font-size:14.5px;color:var(--ink);background:var(--bg)}
+.maps a:hover{border-color:var(--teal);color:var(--teal)}
+.note{font-size:14px;color:var(--mute)}
+/* practical */
+.prat{background:var(--sand)}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.pc{background:var(--card);border-radius:18px;padding:22px}
+.pc h3{font-size:28px;margin-bottom:10px}
+.pc p,.pc ul{margin:0 0 8px}
+.big{display:flex;gap:18px;flex-wrap:wrap;margin:6px 0 10px}
+.big b{font-family:Cormorant,serif;font-size:44px;font-weight:600;color:var(--sea);line-height:1}
+.big span{display:block;font-size:14px;color:var(--mute)}
+.checks{list-style:none;padding:0;margin:0}
+.checks label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;cursor:pointer;border-bottom:1px solid var(--line)}
+.checks input{appearance:none;flex:none;width:24px;height:24px;border:2px solid var(--sea);border-radius:7px;margin:1px 0 0;display:grid;place-content:center;cursor:pointer;background:var(--card)}
+.checks input:checked{background:var(--teal);border-color:var(--teal)}
+.checks input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.checks input:checked+span{text-decoration:line-through;color:var(--mute)}
+.prog2{height:8px;background:var(--sand2);border-radius:9px;overflow:hidden;margin:4px 0 12px}
+.prog2 i{display:block;height:100%;background:var(--teal);width:0;transition:width .3s}
+footer{background:var(--seaD);color:#d7e1e0;text-align:center}
+footer h2{color:#fff;font-size:clamp(30px,4vw,44px)}
+footer p{margin:10px auto 0;max-width:56ch}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+.rise{animation:rise .9s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Oman · 2026</b><a href="#accueil">Accueil</a><a href="#boucle">La boucle</a><a href="#itineraire">Itinéraire</a><a href="#pratique">Pratique</a></div></nav>
+
+<header class="hero" id="accueil">
+<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky2)"/><stop offset=".75" stop-color="var(--sky1)"/></linearGradient>
+<linearGradient id="hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--w1)"/><stop offset="1" stop-color="var(--w2)"/></linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#hs)"/>
+<circle cx="1180" cy="330" r="70" fill="var(--sun)" opacity=".9"/>
+<path d="M0 560 C140 470 230 500 330 440 C430 380 520 470 640 420 C760 370 840 300 980 360 C1100 410 1180 340 1300 380 C1420 420 1500 390 1600 420 V640 H0Z" fill="var(--m1)"/>
+<path d="M0 600 C120 560 220 590 320 540 C420 490 480 560 600 520 C700 486 800 540 900 500 C1000 470 1080 520 1180 480 C1280 450 1380 520 1600 500 V660 H0Z" fill="var(--m2)"/>
+<path d="M980 640 C1060 560 1110 580 1170 540 C1240 500 1300 560 1360 540 C1440 515 1520 560 1600 545 V680 H980Z" fill="var(--m3)"/>
+<rect y="630" width="1600" height="200" fill="url(#hw)"/>
+<g stroke="#ffffff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"><path d="M120 680h90M380 700h60M700 672h120M260 740h80M560 760h90M900 720h70M1050 770h110M180 800h60"/></g>
+<!-- fort on rock -->
+<path d="M1120 660 C1150 600 1220 590 1300 600 C1380 610 1440 630 1480 660Z" fill="var(--m3)"/>
+<g>
+<rect x="1190" y="520" width="200" height="90" fill="var(--wall)"/>
+<rect x="1330" y="520" width="60" height="90" fill="var(--wallS)"/>
+<path d="M1190 520h200v-10h-14v-10h-14v10h-14v-10h-14v10h-14v-10h-14v10h-14v-10h-14v10h-14v-10h-14v10h-14v-10h-14v10h-14v-10h-14v10h-14z" fill="var(--wall)"/>
+<rect x="1150" y="470" width="80" height="140" rx="6" fill="var(--wall)"/>
+<rect x="1200" y="470" width="30" height="140" fill="var(--wallS)"/>
+<path d="M1146 470h88v-12h-12v-8h-12v8h-14v-8h-12v8h-14v-8h-12v8h-12z" fill="var(--wall)"/>
+<rect x="1180" y="510" width="12" height="22" rx="6" fill="var(--m3)"/><rect x="1260" y="550" width="12" height="20" rx="6" fill="var(--m3)"/><rect x="1300" y="550" width="12" height="20" rx="6" fill="var(--m3)"/>
+</g>
+<!-- dhow -->
+<g transform="translate(470 640)">
+<path d="M-120 0 C-80 34 80 34 140 -6 L150 -14 L-130 -8Z" fill="#6b4a2f"/>
+<path d="M-118 -2 L144 -8" stroke="#3f2a19" stroke-width="3"/>
+<path d="M0 -10 V-190" stroke="#3f2a19" stroke-width="5"/>
+<path d="M-6 -186 C40 -150 90 -80 120 -18 L-10 -14Z" fill="#f7efdf"/>
+<path d="M-6 -186 C10 -130 20 -70 24 -16 L-10 -14Z" fill="#e3d6bf"/>
+</g>
+<path d="M300 650 C330 664 640 664 700 646" stroke="#ffffff" stroke-opacity=".25" stroke-width="4" fill="none"/>
+<!-- beach -->
+<path d="M0 800 C300 770 600 790 900 800 C1200 812 1400 780 1600 790 V900 H0Z" fill="var(--dune)"/>
+<path d="M0 812 C300 786 600 806 900 814" stroke="#ffffff" stroke-opacity=".6" stroke-width="4" fill="none"/>
+<!-- palms -->
+<g fill="var(--palm)">
+<path d="M1460 900 C1450 800 1440 720 1470 640 L1480 642 C1456 720 1466 800 1478 900Z"/>
+<path d="M1472 640 C1420 600 1360 610 1320 650 C1380 630 1420 636 1472 648Z M1474 640 C1520 590 1580 600 1610 640 C1560 622 1520 628 1476 648Z M1472 642 C1460 590 1420 560 1380 556 C1430 586 1450 610 1470 646Z M1476 642 C1500 590 1540 570 1580 570 C1530 596 1510 616 1478 648Z M1474 640 C1470 600 1480 570 1500 550 C1490 590 1486 616 1478 646Z"/>
+<path d="M90 900 C96 820 110 760 80 700 L88 698 C122 760 108 820 104 900Z"/>
+<path d="M84 700 C40 660 -10 664 -40 700 C10 684 44 690 84 708Z M86 700 C130 656 190 660 220 700 C170 682 130 688 88 708Z M84 702 C80 650 50 626 10 620 C56 648 72 672 82 706Z M88 702 C110 650 150 632 190 632 C140 656 120 676 90 708Z"/>
+</g>
+</svg>
+<div class="txt rise">
+<h1>Oman – Notre aventure à deux</h1>
+<p class="sub">Du samedi 26 décembre 2026 au mardi 5 janvier 2027</p>
+<p class="names">Jordane &amp; Kaïna</p>
+</div>
+</header>
+
+<section class="band intro">
+<div class="wrap">
+<div>
+<p id="cdLabel" style="margin:0 0 10px;color:#c6d6db">Départ dans</p>
+<div class="count" id="cd" aria-live="polite">
+<div><strong id="cdD">–</strong><span>jours</span></div>
+<div><strong id="cdH">–</strong><span>heures</span></div>
+<div><strong id="cdM">–</strong><span>minutes</span></div>
+<div><strong id="cdS">–</strong><span>secondes</span></div>
+</div>
+<div class="facts">
+<div><b>10</b><span>nuits</span></div><div><b>11</b><span>jours</span></div><div><b>≈ 1 100</b><span>km en 4×4</span></div><div><b>6</b><span>étapes</span></div>
+</div>
+</div>
+<div>
+<h2>Mer turquoise, wadis et montagnes</h2>
+<p class="lead">Une boucle au départ de Mascate : la capitale blanche face à la mer, la côte sauvage entre Fins et Sur avec ses wadis émeraude et ses tortues, puis l'intérieur – Nizwa et son fort, les terrasses fleuries du Jebel Akhdar, le Grand Canyon d'Arabie au Jebel Shams – avant trois jours de mer et de snorkeling pour finir à Mascate. Pas de désert : de l'eau, de la roche et des villages de terre.</p>
+<a class="btn" href="#itineraire">Voir l'itinéraire jour par jour <span aria-hidden="true">→</span></a>
+</div>
+</div>
+</section>
+
+<section class="band loop" id="boucle">
+<div class="wrap">
+<div class="head"><h2>La boucle, étape par étape</h2><p>Six étapes, dans cet ordre exact, et le nombre de nuits à chacune.</p></div>
+<div class="loopgrid">
+<svg class="loopsvg" id="loopsvg" viewBox="0 0 640 420" role="img" aria-label="Schéma de la boucle : Mascate, Sur et Fins, Nizwa, Jebel Akhdar, Jebel Shams, retour à Mascate"></svg>
+<ol class="stages" id="stages"></ol>
+</div>
+</div>
+</section>
+
+<section class="band" id="itineraire">
+<div class="wrap">
+<div class="head"><h2>Itinéraire jour par jour</h2><p>Chaque journée avec son programme, la route, les adresses et l'hébergement. Touchez un lieu pour l'ouvrir dans Google Maps.</p></div>
+<div class="chips" id="chips"></div>
+<div id="days"></div>
+<p class="note">Horaires, prix et disponibilités des lieux et adresses sont à vérifier avant d'y aller : ils changent souvent, surtout pendant les fêtes.</p>
+</div>
+</section>
+
+<section class="band prat" id="pratique">
+<div class="wrap">
+<div class="head"><h2>Pratique</h2><p>L'essentiel à savoir et à préparer avant le départ.</p></div>
+<div class="pgrid">
+<div class="pc">
+<h3>Météo fin décembre</h3>
+<div class="big"><div><b>≈ 26°</b><span>journée sur la côte</span></div><div><b>≈ 24°</b><span>eau de mer</span></div><div><b>5–15°</b><span>montagnes, nuit/jour</span></div></div>
+<p>La meilleure saison : soleil, peu d'humidité. Au Jebel Akhdar et au Jebel Shams (2 000 m et plus), il fait froid la nuit du 31 et du 1er : prévoir doudoune légère et bonnet. Soleil couché vers 17 h 45.</p>
+<p class="note">Valeurs moyennes, à titre indicatif.</p>
+</div>
+<div class="pc">
+<h3>La voiture</h3>
+<p><b>Un 4×4 est indispensable</b> : la route du Jebel Akhdar est contrôlée par la police au pied de la montagne et seuls les 4×4 passent. Il est aussi recommandé pour le Jebel Shams et le haut du Wadi Tiwi.</p>
+<p>Conduite à droite, radars très nombreux, carburant bon marché. Ne pas rouler de nuit hors des villes (dromadaires, ânes). Faire le plein avant de monter en montagne.</p>
+</div>
+<div class="pc">
+<h3>Bon à savoir</h3>
+<ul class="list">
+<li>Monnaie : rial omanais (OMR), 1 OMR ≈ 2,4 €. Carte acceptée presque partout, espèces pour les souks et les bateaux.</li>
+<li>Décalage : +3 h par rapport à la France.</li>
+<li>Tenue : épaules et genoux couverts hors plage ; à la Grande Mosquée, manches longues et foulard pour Kaïna.</li>
+<li>Wadis : se baigner en tee-shirt et short par-dessus le maillot.</li>
+<li>Alcool : uniquement dans les hôtels et restaurants autorisés.</li>
+<li>Visa : séjour de 14 jours sans visa pour les Français, à revérifier avant le départ.</li>
+</ul>
+</div>
+<div class="pc">
+<h3>Réservations</h3>
+<div class="prog2"><i id="pb1"></i></div>
+<ul class="checks" id="ck1"></ul>
+</div>
+<div class="pc">
+<h3>Dans la valise</h3>
+<div class="prog2"><i id="pb2"></i></div>
+<ul class="checks" id="ck2"></ul>
+</div>
+<div class="pc">
+<h3>Numéros utiles</h3>
+<div class="big"><div><b>9999</b><span>urgences à Oman</span></div></div>
+<p>Police, ambulance et pompiers. Gardez sur vous le numéro d'assistance de l'assurance voyage et celui du loueur de voiture.</p>
+<p class="note">Les cases cochées sont gardées sur chaque téléphone : chacun voit les siennes.</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="band">
+<h2>Bon voyage, Jordane &amp; Kaïna</h2>
+<p>Mascate · Fins · Sur · Nizwa · Jebel Akhdar · Jebel Shams · Mascate</p>
+</footer>
+
+<script>
+{
+const gm=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const pin='<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>';
+const car='<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v4h-2v2h-3v-2H8v2H5v-2H3v-4a2 2 0 0 1 2-2zm2.1 0h9.8l-1.1-3.4a.8.8 0 0 0-.8-.6H9a.8.8 0 0 0-.8.6zM6.5 15.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm11 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>';
+
+/* --- illustrations --- */
+const palm=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})" fill="var(--palm)"><path d="M-3 0 C-5 -40 -2 -70 6 -100 L10 -99 C3 -70 2 -40 4 0Z"/><path d="M8 -100 C-14 -116 -36 -112 -48 -96 C-26 -104 -12 -102 8 -96Z M8 -100 C28 -118 52 -114 62 -98 C42 -106 26 -104 8 -96Z M8 -100 C2 -122 -12 -132 -28 -134 C-10 -120 -2 -110 6 -96Z M8 -100 C18 -122 34 -130 50 -130 C30 -118 20 -108 10 -96Z"/></g>`;
+const defs=id=>`<defs><linearGradient id="s${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky2)"/><stop offset="1" stop-color="var(--sky1)"/></linearGradient><linearGradient id="w${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--w1)"/><stop offset="1" stop-color="var(--w2)"/></linearGradient><linearGradient id="t${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4cc6bb"/><stop offset="1" stop-color="#11857d"/></linearGradient><linearGradient id="f${id}" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient></defs>`;
+const S={
+city:i=>`<rect width="400" height="300" fill="url(#s${i})"/><circle cx="300" cy="80" r="26" fill="var(--sun)"/><path d="M0 150 C60 110 110 130 160 100 C220 70 260 120 320 96 C360 82 380 100 400 96 V200 H0Z" fill="var(--m2)"/><path d="M0 170 C80 150 140 170 220 150 C300 132 350 160 400 150 V210 H0Z" fill="var(--m3)"/>${[20,60,96,150,190,232,270,316,350].map((x,k)=>`<rect x="${x}" y="${178-(k%3)*10}" width="${30+(k%2)*8}" height="${30+(k%3)*10}" fill="var(--wall)"/><rect x="${x+20+(k%2)*8}" y="${178-(k%3)*10}" width="10" height="${30+(k%3)*10}" fill="var(--wallS)"/>`).join('')}<rect x="244" y="150" width="20" height="58" fill="var(--wall)"/><path d="M240 150h28l-14-14z" fill="var(--wallS)"/><rect y="206" width="400" height="94" fill="url(#w${i})"/><g transform="translate(120 236)"><path d="M-40 0 C-20 14 30 14 50 -2 L54 -6 L-44 -4Z" fill="#6b4a2f"/><path d="M0 -4V-60" stroke="#3f2a19" stroke-width="2.5"/><path d="M-2 -58 C18 -44 34 -20 44 -4 L-2 -4Z" fill="#f7efdf"/></g><path d="M200 250h60M40 270h50M300 280h50" stroke="#fff" stroke-opacity=".35" stroke-width="2.5" stroke-linecap="round"/>`,
+mosque:i=>`<rect width="400" height="300" fill="url(#s${i})"/><path d="M0 200 C80 170 160 190 240 170 C300 156 360 176 400 168 V300 H0Z" fill="var(--m1)"/><rect x="90" y="170" width="220" height="80" fill="var(--wall)"/><rect x="250" y="170" width="60" height="80" fill="var(--wallS)"/><path d="M140 170 C140 110 260 110 260 170Z" fill="var(--wall)"/><path d="M200 116 C236 122 260 140 260 170 H220 C222 140 214 124 200 116Z" fill="var(--wallS)"/><path d="M196 110 h8 v-16 h-8z" fill="#c9a25a"/><rect x="40" y="70" width="22" height="180" fill="var(--wall)"/><rect x="54" y="70" width="8" height="180" fill="var(--wallS)"/><path d="M36 70h30l-15-28z" fill="#c9a25a"/><rect x="338" y="70" width="22" height="180" fill="var(--wall)"/><rect x="352" y="70" width="8" height="180" fill="var(--wallS)"/><path d="M334 70h30l-15-28z" fill="#c9a25a"/>${[110,150,190,230,270].map(x=>`<path d="M${x} 250v-36a10 10 0 0 1 20 0v36z" fill="var(--m3)"/>`).join('')}<rect y="250" width="400" height="50" fill="var(--dune)"/>`,
+wadi:i=>`<rect width="400" height="300" fill="url(#s${i})"/><path d="M0 0 H130 C120 60 150 120 120 180 C110 210 140 240 130 300 H0Z" fill="var(--m2)"/><path d="M0 0 H90 C80 80 110 150 80 300 H0Z" fill="var(--m3)"/><path d="M400 0 H270 C290 70 250 130 280 190 C296 222 270 260 280 300 H400Z" fill="var(--m2)"/><path d="M400 0 H320 C340 90 300 170 330 300 H400Z" fill="var(--m3)"/><path d="M120 200 C170 190 230 196 286 204 C300 240 290 270 300 300 H110 C120 260 110 230 120 200Z" fill="url(#t${i})"/><path d="M150 230h40M220 250h50M160 276h60" stroke="#fff" stroke-opacity=".45" stroke-width="2.5" stroke-linecap="round"/>${palm(150,200,.8)}${palm(250,196,.65)}`,
+coast:i=>`<rect width="400" height="300" fill="url(#s${i})"/><circle cx="90" cy="90" r="22" fill="var(--sun)"/><path d="M260 150 C280 90 320 70 400 60 V200 H240Z" fill="var(--m2)"/><path d="M300 160 C320 120 360 110 400 104 V200 H290Z" fill="var(--m3)"/><rect y="150" width="400" height="80" fill="url(#t${i})"/><path d="M0 160 H400 V180 H0Z" fill="#fff" opacity=".12"/><path d="M0 230 C100 210 200 224 300 214 C350 210 380 218 400 214 V300 H0Z" fill="var(--dune)"/><path d="M0 232 C100 212 200 226 300 216" stroke="#fff" stroke-opacity=".7" stroke-width="3" fill="none"/><g transform="translate(150 262)"><ellipse rx="34" ry="20" fill="#6b5a36"/><path d="M-20 -8 l14 -8 14 8 -14 8z M6 -8 l12 -6 10 8 -12 6z M-18 6 l12 -6 12 8 -12 6z" fill="#8c7a4c"/><ellipse cx="40" cy="-2" rx="10" ry="7" fill="#7a6a42"/><path d="M-26 12 l-16 10 M22 14 l14 10 M-26 -12 l-14 -10 M24 -14 l16 -12" stroke="#6b5a36" stroke-width="7" stroke-linecap="round"/></g>`,
+fort:i=>`<rect width="400" height="300" fill="url(#s${i})"/><circle cx="320" cy="70" r="24" fill="var(--sun)"/><path d="M0 170 C70 120 140 150 210 110 C280 80 340 120 400 110 V230 H0Z" fill="var(--m1)"/><path d="M130 240 V130 C130 112 250 112 250 130 V240Z" fill="var(--wall)"/><path d="M200 116 C232 118 250 124 250 130 V240 H214 V120Z" fill="var(--wallS)"/><path d="M126 130 h128 v-10 h-12 v-8 h-12 v8 h-14 v-8 h-12 v8 h-14 v-8 h-12 v8 h-14 v-8 h-12 v8 h-14 v-8 h-12 v8 h-12z" fill="var(--wall)"/><rect x="160" y="150" width="10" height="18" rx="5" fill="var(--m3)"/><rect x="200" y="160" width="10" height="18" rx="5" fill="var(--m3)"/><rect x="20" y="200" width="380" height="50" fill="var(--wall)"/><rect x="250" y="200" width="150" height="50" fill="var(--wallS)"/>${palm(60,250,.9)}${palm(310,252,1)}${palm(360,256,.75)}<rect y="248" width="400" height="52" fill="var(--dune)"/>`,
+terraces:i=>`<rect width="400" height="300" fill="url(#s${i})"/><path d="M0 120 C80 60 160 80 220 50 C300 20 360 60 400 50 V300 H0Z" fill="var(--m1)"/>${[0,1,2,3,4,5].map(k=>`<path d="M${-20+k*10} ${150+k*24} C100 ${136+k*24} 250 ${146+k*24} ${420-k*8} ${130+k*24} V${148+k*24} C250 ${164+k*24} 100 ${154+k*24} ${-20+k*10} ${168+k*24}Z" fill="${k%2?'#7d8f3e':'#6b7a34'}"/><path d="M${-20+k*10} ${168+k*24} C100 ${154+k*24} 250 ${164+k*24} ${420-k*8} ${148+k*24} V${154+k*24} C250 ${170+k*24} 100 ${160+k*24} ${-20+k*10} ${174+k*24}Z" fill="var(--m3)"/>`).join('')}${[[80,150],[150,170],[260,150],[330,196],[110,222],[210,240]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="#e48aa3"/><circle cx="${x+9}" cy="${y+3}" r="4" fill="#f3b3c4"/>`).join('')}<g><rect x="250" y="60" width="44" height="34" fill="var(--wall)"/><rect x="282" y="60" width="12" height="34" fill="var(--wallS)"/><rect x="300" y="70" width="34" height="24" fill="var(--wall)"/><rect x="326" y="70" width="8" height="24" fill="var(--wallS)"/></g>`,
+canyon:i=>`<rect width="400" height="300" fill="url(#s${i})"/><path d="M0 90 C100 70 200 84 400 70 V300 H0Z" fill="var(--m1)"/><path d="M0 110 H170 C160 160 190 200 176 300 H0Z" fill="var(--m2)"/><path d="M400 100 H230 C250 160 214 220 236 300 H400Z" fill="var(--m2)"/><path d="M0 140 H120 C110 200 150 240 140 300 H0Z" fill="var(--m3)"/><path d="M400 130 H290 C300 200 270 250 284 300 H400Z" fill="var(--m3)"/><path d="M176 300 C190 240 170 190 200 150 C214 190 230 240 236 300Z" fill="var(--w2)" opacity=".5"/><path d="M0 108 H168" stroke="var(--wall)" stroke-width="3"/><g transform="translate(70 104)"><rect x="-6" y="-22" width="5" height="22" fill="var(--ink)"/><circle cx="-3.5" cy="-26" r="4" fill="var(--ink)"/><rect x="4" y="-20" width="5" height="20" fill="var(--ink)"/><circle cx="6.5" cy="-24" r="3.6" fill="var(--ink)"/></g>`,
+island:i=>`<rect width="400" height="300" fill="url(#s${i})"/><circle cx="320" cy="70" r="22" fill="var(--sun)"/><rect y="120" width="400" height="180" fill="url(#t${i})"/><path d="M40 130 C70 96 130 96 170 130Z" fill="var(--m1)"/><path d="M110 130 C126 108 150 106 170 130Z" fill="var(--m2)"/><path d="M250 128 C270 110 300 110 320 128Z" fill="var(--m1)"/><path d="M60 132 H160" stroke="var(--dune)" stroke-width="4"/>${[[60,230,'#f08a5d'],[120,260,'#e8c14f'],[300,240,'#f08a5d'],[350,270,'#9bd0c8']].map(([x,y,c])=>`<path d="M${x} ${y+30} C${x-14} ${y+10} ${x-10} ${y-4} ${x} ${y} C${x+10} ${y-4} ${x+14} ${y+10} ${x} ${y+30}Z" fill="${c}" opacity=".85"/>`).join('')}<g transform="translate(220 210)"><path d="M-14 0 C0 -12 20 -10 30 0 C20 10 0 12 -14 0Z" fill="#f4d35e"/><path d="M-14 0 l-12 -8 v16z" fill="#f4d35e"/><circle cx="20" cy="-2" r="2" fill="#123"/></g><g transform="translate(200 160)"><path d="M-30 0 C-20 10 30 10 40 -2 L-34 -2Z" fill="#fff"/><rect x="-6" y="-12" width="24" height="10" fill="#fff"/><rect x="2" y="-10" width="10" height="6" fill="var(--w1)"/></g>`,
+plane:i=>`<rect width="400" height="300" fill="url(#s${i})"/><circle cx="300" cy="150" r="30" fill="var(--sun)"/><path d="M0 210 C80 180 160 200 240 184 C320 168 360 190 400 184 V300 H0Z" fill="var(--m2)"/><rect y="240" width="400" height="60" fill="url(#w${i})"/><g transform="translate(150 100) rotate(-12)" fill="var(--wall)"><path d="M-70 0 C-70 -8 60 -10 80 -4 C90 0 90 4 80 6 C60 10 -70 8 -70 0Z"/><path d="M0 -4 L-30 -50 H-16 L30 -4Z M0 4 L-30 50 H-16 L30 4Z M-60 -2 L-72 -26 H-62 L-44 -2Z"/></g>`
+};
+const scene=(k,i)=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${defs(i)}${S[k](i)}<rect width="400" height="300" fill="url(#f${i})"/></svg>`;
+
+/* --- days --- */
+const D=[
+{d:'2026-12-26',w:'Samedi',t:'Arrivée et premier coucher de soleil',p:'Mascate',sc:'plane',
+dr:'Aéroport → corniche de Mutrah : environ 30 min (35 km). Retrait du 4×4 à l\'aéroport.',
+prog:[['Arrivée','Récupération de la voiture de location, achat d\'une carte SIM locale (Omantel ou Ooredoo) dans le hall des arrivées.'],['Après-midi','Installation à l\'hôtel, pause piscine ou plage.'],['Fin de journée','Balade sur la corniche de Mutrah au coucher du soleil, le port, les dhows et les montagnes rousses derrière.'],['Soir','Plongée dans le souk de Mutrah (encens, lampes, argent) puis premier dîner omanais.']],
+acts:['Corniche de Mutrah','Souk de Mutrah','Fort de Mutrah vu depuis le port'],
+food:[['Bait Al Luban','cuisine omanaise sur la corniche de Mutrah, terrasse face au port'],['Marchands de karak et de shawarma','le long de la corniche, pour grignoter']],
+stay:{n:'Mascate, 2 nuits (26 et 27 déc.)',o:[['Al Bustan Palace, a Ritz-Carlton Hotel','palais face à une crique, entre la vieille ville et les plages'],['Shangri-La Barr Al Jissah','trois hôtels sur une baie, plage et snorkeling'],['Hôtel près de Mutrah','pratique pour la corniche et le souk à pied']]},
+tips:['Demander un 4×4 confirmé par écrit au loueur (indispensable pour le Jebel Akhdar).','Le souk est plus animé après 17 h ; il ferme en partie en milieu de journée.'],
+maps:['Muscat International Airport','Mutrah Corniche','Mutrah Souq','Bait Al Luban Muscat']},
+
+{d:'2026-12-27',w:'Dimanche',t:'La Grande Mosquée et le vieux Mascate',p:'Mascate',sc:'mosque',
+dr:'Trajets en ville de 15 à 30 min entre chaque visite.',
+prog:[['8 h','Grande Mosquée Sultan Qaboos à l\'ouverture (visites non-musulmans le matin, sauf vendredi) : le lustre, le tapis géant, les cours de marbre.'],['11 h','Opéra Royal, son architecture et ses jardins (visites guidées certains jours).'],['Déjeuner','Cuisine omanaise à Madinat Sultan Qaboos.'],['Après-midi','Vieux Mascate : palais Al Alam, forts portugais Jalali et Mirani, musée Bait Al Zubair.'],['Fin de journée','Plage de Qurum ou point de vue de Riyam sur la baie.']],
+acts:['Grande Mosquée Sultan Qaboos','Opéra Royal','Palais Al Alam','Musée Bait Al Zubair','Plage de Qurum'],
+food:[['Kargeen Caffe','jardin à la lanterne, shuwa et mezzés, Madinat Sultan Qaboos'],['Ubhar','cuisine omanaise revisitée, quartier de Bareeq Al Shatti'],['Bin Ateeq','chaîne omanaise traditionnelle, repas assis au sol']],
+stay:{n:'Même hôtel que la veille',o:[]},
+tips:['Mosquée : bras et jambes couverts pour les deux, foulard pour Kaïna (abayas prêtées sur place). Arriver avant 9 h, sortie obligatoire à 11 h.','Le palais Al Alam se visite seulement de l\'extérieur.'],
+maps:['Sultan Qaboos Grand Mosque','Royal Opera House Muscat','Al Alam Palace','Bait Al Zubair Museum','Qurum Beach','Kargeen Caffe Muscat']},
+
+{d:'2026-12-28',w:'Lundi',t:'Bimmah, Fins et le Wadi Shab',p:'Région de Sur et Fins',sc:'wadi',
+dr:'Mascate → Bimmah : 1 h 30 (130 km, autoroute côtière). Bimmah → Fins : 15 min. Fins → Wadi Shab : 15 min. Wadi Shab → Sur : 40 min.',
+prog:[['7 h 30','Départ de Mascate par l\'autoroute côtière, vues sur la mer et les montagnes.'],['9 h','Gouffre de Bimmah : bassin d\'eau turquoise dans un cratère calcaire, baignade.'],['10 h 30','Wadi Shab : barque pour traverser (quelques rials), 45 min de marche entre les falaises et les palmiers, puis baignade de bassin en bassin jusqu\'à la grotte à cascade, accessible en nageant par une fente dans la roche.'],['15 h','Déjeuner tardif, puis plage de Fins : sable blanc, eau limpide, rochers noirs.'],['Soir','Arrivée à l\'hébergement, dîner de poisson grillé.']],
+acts:['Gouffre de Bimmah','Wadi Shab et sa grotte','Plage de Fins'],
+food:[['Pique-nique','à prévoir pour le Wadi Shab : pas de restaurant à l\'intérieur'],['Restaurants de poisson grillé','sur la corniche de Sur et à Al Ayjah']],
+stay:{n:'Alternative à Tiwi : Sur ou Ras Al Hadd, 2 nuits (28 et 29 déc.)',o:[['Sur Plaza Hotel','en ville, à 40 min du Wadi Shab, base pratique pour les deux jours'],['Sur Grand Hotel','sur la corniche de Sur, vue mer'],['Ras Al Jinz Turtle Reserve (lodge)','au cœur de la réserve, idéal pour les tortues, à 50 min de Sur'],['Turtle Beach Resort, Ras Al Hadd','simple, au bord de la plage, près de la réserve']]},
+tips:['Arriver au Wadi Shab avant 11 h, avant les groupes. Dernière barque retour vers 17 h, à vérifier sur place.','Chaussures d\'eau, sac étanche pour le téléphone : il faut nager pour la grotte.','Hébergement conseillé : un seul hôtel à Sur pour les deux nuits, plus central que Fins (peu d\'hôtels).'],
+maps:['Bimmah Sinkhole','Fins Beach','Wadi Shab','Sur Plaza Hotel','Sur Grand Hotel','Ras Al Jinz Turtle Reserve']},
+
+{d:'2026-12-29',w:'Mardi',t:'Wadi Tiwi, Sur et les tortues',p:'Région de Sur et Fins',sc:'coast',
+dr:'Sur → Wadi Tiwi : 30 min. Wadi Tiwi → Sur : 30 min. Sur → Ras Al Jinz : 50 min.',
+prog:[['8 h','Wadi Tiwi : route étroite entre les plantations de palmiers et de bananiers jusqu\'aux villages perchés. Le haut du wadi se fait en 4×4.'],['Midi','Retour vers Sur, déjeuner.'],['Après-midi','Sur : chantier des dhows (boutres construits à la main), phare et village d\'Al Ayjah, vue depuis les tours de guet.'],['Soir','Réserve des tortues de Ras Al Jinz : visite guidée de nuit sur la plage pour voir les tortues vertes pondre ou les bébés rejoindre la mer.']],
+acts:['Wadi Tiwi','Chantier des dhows de Sur','Phare d\'Al Ayjah','Tortues de Ras Al Jinz'],
+food:[['Poisson du jour','dans les restaurants de la corniche de Sur'],['Restaurant de la réserve','sur place à Ras Al Jinz, avant la visite du soir']],
+stay:{n:'Même hébergement que la veille',o:[]},
+tips:['Réserver la visite des tortues à l\'avance (places limitées). Il y a aussi une sortie à l\'aube.','Pas de flash ni de lampe sur la plage des tortues.','Dans le Wadi Tiwi, se garer avant les passages les plus étroits si la route est encombrée.'],
+maps:['Wadi Tiwi','Sur Dhow Factory','Al Ayjah Lighthouse','Ras Al Jinz Turtle Reserve']},
+
+{d:'2026-12-30',w:'Mercredi',t:'Wadi Bani Khalid, route vers Nizwa',p:'Nizwa',sc:'fort',
+dr:'Sur → Wadi Bani Khalid : 1 h 45 (150 km). Wadi Bani Khalid → Nizwa : 2 h 30 (210 km). Environ 4 h 15 de route au total.',
+prog:[['8 h','Départ de Sur vers l\'intérieur des terres.'],['10 h','Wadi Bani Khalid : bassins vert émeraude entourés de palmiers, baignade, petite marche jusqu\'à la grotte de Moqal.'],['13 h','Déjeuner au wadi puis route vers Nizwa par Ibra.'],['17 h','Arrivée à Nizwa, promenade dans le vieux quartier Harat Al Aqr, au pied du fort.'],['Soir','Dîner à Nizwa.']],
+acts:['Wadi Bani Khalid','Grotte de Moqal','Harat Al Aqr, Nizwa'],
+food:[['Restaurant du Wadi Bani Khalid','simple, près des bassins'],['Bin Ateeq Nizwa','cuisine omanaise traditionnelle']],
+stay:{n:'Nizwa, 1 nuit (30 déc.)',o:[['Maison d\'hôtes à Harat Al Aqr','maisons de terre restaurées dans le vieux quartier, à pied du fort et du souk'],['Golden Tulip Nizwa','hôtel classique avec piscine, à la sortie de la ville']]},
+tips:['Wadi Bani Khalid est plus fréquenté que le Wadi Shab : arriver tôt.','Seul long trajet du voyage : faire le plein à Sur.'],
+maps:['Wadi Bani Khalid','Moqal Cave','Harat Al Aqr Nizwa','Bin Ateeq Nizwa','Golden Tulip Nizwa']},
+
+{d:'2026-12-31',w:'Jeudi',t:'Nizwa puis le Jebel Akhdar pour le réveillon',p:'Jebel Akhdar',sc:'terraces',
+dr:'Nizwa → Birkat Al Mouz : 20 min. Birkat Al Mouz → Jebel Akhdar (Saiq) : 40 min, montée raide, contrôle de police au pied.',
+prog:[['8 h','Fort de Nizwa et sa grande tour ronde, vue sur l\'oasis. Puis le souk : dattes, halwa, poteries, khanjars.'],['11 h','Birkat Al Mouz : village abandonné et falaj (canal d\'irrigation classé UNESCO) au milieu des bananiers.'],['13 h','Montée au Jebel Akhdar, la montagne verte, à 2 000 m.'],['15 h','Randonnée des villages en terrasses : Al Ayn, Al Aqr et Sayq, entre grenadiers et rosiers, environ 2 h.'],['Coucher du soleil','Diana\'s Point, au bord du canyon.'],['Soir','Dîner du réveillon à l\'hôtel.']],
+acts:['Fort de Nizwa','Souk de Nizwa','Birkat Al Mouz','Villages en terrasses','Diana\'s Point'],
+food:[['Cafés du souk de Nizwa','karak et halwa omanaise'],['Dîner du Nouvel An à l\'hôtel','à réserver à l\'avance, places prises vite pour le 31']],
+stay:{n:'Jebel Akhdar, 1 nuit (31 déc.)',o:[['Anantara Al Jabal Al Akhdar','au bord de la falaise, piscine à débordement face au canyon'],['Alila Jabal Akhdar','architecture de pierre, au calme'],['Sahab Hotel','plus simple, terrasses avec vue sur les villages']]},
+tips:['4×4 obligatoire : la police contrôle au pied de la montagne et refait demi-tour aux autres voitures.','Il fait frais : 10 à 15 °C la journée, parfois 5 °C la nuit.','Le sentier des villages est ombragé et facile, mais avec des marches irrégulières.'],
+maps:['Nizwa Fort','Nizwa Souq','Birkat Al Mouz','Al Ayn Jebel Akhdar','Diana\'s Point Jebel Akhdar','Anantara Al Jabal Al Akhdar','Alila Jabal Akhdar']},
+
+{d:'2027-01-01',w:'Vendredi',t:'Bahla, Misfat et le Jebel Shams',p:'Jebel Shams',sc:'canyon',
+dr:'Jebel Akhdar → Nizwa : 50 min. Nizwa → Bahla : 35 min. Bahla → Al Hamra : 25 min. Al Hamra → Jebel Shams : 1 h, dernier tronçon en lacets.',
+prog:[['6 h 15','Pour les courageux : descente vers Nizwa pour le marché aux chèvres du vendredi matin (environ 7 h–9 h), spectacle unique.'],['10 h','Fort de Bahla (UNESCO) et ses remparts de terre, horaires réduits le vendredi.'],['12 h','Al Hamra : vieilles maisons de terre sur plusieurs étages, musée vivant Bait Al Safah.'],['14 h','Misfat Al Abriyeen : village accroché à la roche, ruelles et jardins le long du falaj.'],['16 h 30','Montée au Jebel Shams, la plus haute montagne d\'Oman.'],['Coucher du soleil','Au bord du Wadi Ghul, le « Grand Canyon d\'Arabie ».']],
+acts:['Marché aux chèvres de Nizwa','Fort de Bahla','Al Hamra et Bait Al Safah','Misfat Al Abriyeen','Canyon du Wadi Ghul'],
+food:[['Bait Al Safah, Al Hamra','café et pain omanais préparés devant vous'],['Dîner à l\'hôtel','seule option au Jebel Shams, réserver']],
+stay:{n:'Jebel Shams, 1 nuit (1er janv.)',o:[['Jebel Shams Resort','chalets à quelques minutes du bord du canyon'],['Sama Heights Resort','lodge sur le plateau, belles vues']]},
+tips:['Vendredi : de nombreux sites ferment en fin de matinée pour la prière. Vérifier les horaires de Bahla.','Nuit très froide au Jebel Shams, souvent proche de 0 °C : doudoune et bonnet.','Respecter l\'intimité des habitants à Misfat : tenue couverte, pas de photos des personnes sans demander.'],
+maps:['Nizwa Goat Market','Bahla Fort','Bait Al Safah Al Hamra','Misfat Al Abriyeen','Jebel Shams Resort','Sama Heights Resort']},
+
+{d:'2027-01-02',w:'Samedi',t:'Balcony Walk et retour vers la mer',p:'Mascate',sc:'canyon',
+dr:'Jebel Shams → Mascate : 3 h 30 (240 km).',
+prog:[['7 h 30','Balcony Walk (sentier W6) : sentier en corniche au-dessus du canyon jusqu\'au village abandonné d\'As Sab, environ 3 h aller-retour, sans dénivelé majeur.'],['11 h','Retour à l\'hôtel, départ vers Mascate.'],['Après-midi','Route, pause déjeuner à Nizwa ou Bahla.'],['Soir','Installation à Mascate, dîner face à la mer.']],
+acts:['Balcony Walk W6','Village abandonné d\'As Sab'],
+food:[['The Beach Restaurant, The Chedi','dîner les pieds presque dans le sable'],['Turkish House','poissons et mezzés, très populaire']],
+stay:{n:'Mascate, 3 nuits (2, 3 et 4 janv.)',o:[['Kempinski Hotel Muscat','à Al Mouj, à deux pas de la marina des excursions'],['The Chedi Muscat','jardins, piscine de 100 m, plage'],['Shangri-La Barr Al Jissah','plage privée et snorkeling devant l\'hôtel']]},
+tips:['Partir tôt : le sentier est à l\'ombre le matin, et la route vers Mascate est longue.','Le sentier est étroit par endroits avec du vide, mais bien tracé ; bonnes chaussures.'],
+maps:['Balcony Walk Jebel Shams','As Sab abandoned village','The Chedi Muscat','Kempinski Hotel Muscat']},
+
+{d:'2027-01-03',w:'Dimanche',t:'Snorkeling aux îles Daymaniyat',p:'Mascate',sc:'island',
+dr:'Hôtel → marina Al Mouj ou Seeb : 20 à 30 min. Puis 45 min à 1 h de bateau.',
+prog:[['8 h','Départ en bateau vers la réserve naturelle des îles Daymaniyat.'],['Matinée','Deux ou trois arrêts snorkeling : tortues, raies, poissons-perroquets et récifs de coraux, souvent des dauphins sur la route.'],['Midi','Pause sur une plage de sable blanc de l\'archipel.'],['Après-midi','Retour vers 14 h, sieste et piscine.'],['Soir','Dîner à Mascate.']],
+acts:['Îles Daymaniyat','Snorkeling avec les tortues','Dauphins en mer'],
+food:[['Restaurants de la marina Al Mouj','après le retour en bateau'],['Kargeen Caffe','si vous ne l\'avez pas fait le 27']],
+stay:{n:'Même hôtel à Mascate',o:[]},
+tips:['Réserver l\'excursion à l\'avance auprès d\'un opérateur agréé (permis de la réserve inclus).','Crème solaire minérale (protège le corail) et tee-shirt anti-UV.','Mer parfois agitée en hiver : la sortie peut être décalée au 4 janvier.'],
+maps:['Daymaniyat Islands','Al Mouj Marina Muscat']},
+
+{d:'2027-01-04',w:'Lundi',t:'Criques cachées et dernier soir',p:'Mascate',sc:'city',
+dr:'Mascate → Bandar Khayran : 40 min. Retour vers Mutrah : 40 min.',
+prog:[['Matinée','Bateau ou kayak dans les criques de Bandar Khayran, eau calme et transparente, snorkeling.'],['Midi','Plage de Qantab ou de Yiti.'],['Fin de journée','Dernier tour au souk de Mutrah : encens, frankincense, khanjar miniature, dattes.'],['Soir','Dîner d\'adieu sur la corniche.']],
+acts:['Bandar Khayran','Plage de Qantab','Souk de Mutrah'],
+food:[['Bait Al Luban','pour finir là où tout a commencé'],['Marché aux poissons de Mutrah','à voir le matin, pour l\'ambiance']],
+stay:{n:'Même hôtel à Mascate',o:[]},
+tips:['Faire les valises la veille si le vol est tôt le 5.','Pour l\'encens, choisir le frankincense « hojari » blanc-vert, le plus réputé.'],
+maps:['Bandar Khayran','Qantab Beach','Yiti Beach','Mutrah Souq','Mutrah Fish Market']},
+
+{d:'2027-01-05',w:'Mardi',t:'Départ',p:'Mascate',sc:'plane',
+dr:'Hôtel → aéroport : 20 à 40 min selon le quartier. Prévoir le retour du véhicule.',
+prog:[['Matinée','Dernière baignade si le temps le permet.'],['Départ','Restitution du 4×4 à l\'aéroport, arriver 3 h avant le vol.']],
+acts:['Retour du véhicule'],
+food:[['Petit-déjeuner à l\'hôtel','avant la route de l\'aéroport']],
+stay:{n:'Pas de nuit',o:[]},
+tips:['Faire le plein et laver la voiture si le loueur l\'exige.','Garder une tenue chaude pour l\'arrivée en France.'],
+maps:['Muscat International Airport']}
+];
+
+const fmt=new Intl.DateTimeFormat('fr-FR',{day:'numeric',month:'long'});
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const now=new Date();const todayKey=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+document.getElementById('chips').innerHTML=D.map((x,i)=>`<a href="#jour-${i+1}"><b>J${i+1}</b>${pd(x.d).getDate()} ${['déc.','janv.'][x.d.startsWith('2027')?1:0]}</a>`).join('');
+document.getElementById('days').innerHTML=D.map((x,i)=>{const dt=pd(x.d);return `<article class="day${x.d===todayKey?' today':''}" id="jour-${i+1}">
+<div class="pic">${scene(x.sc,i)}<div class="tag"><div class="n">${dt.getDate()}</div><div class="w">${x.w} ${fmt.format(dt)} · Jour ${i+1}</div></div></div>
+<div class="body"><h3>${x.t}</h3><p class="where">${x.p}</p>
+<div class="drive">${car}<span>${x.dr}</span></div>
+<h4>Programme</h4><ul class="prog">${x.prog.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul>
+<div class="cols"><div><h4>À ne pas manquer</h4><ul class="list">${x.acts.map(a=>`<li>${a}</li>`).join('')}</ul></div>
+<div><h4>Où manger</h4><ul class="list food">${x.food.map(([a,b])=>`<li>${a} <span>– ${b}</span></li>`).join('')}</ul></div></div>
+<div class="stay"><h4>Hébergement · ${x.stay.n}</h4>${x.stay.o.length?`<ul class="list stay">${x.stay.o.map(([a,b])=>`<li><a href="${gm(a+' Oman')}" target="_blank" rel="noopener">${a}</a> <span>– ${b}</span></li>`).join('')}</ul>`:''}</div>
+<h4>Conseils</h4><ul class="list tips">${x.tips.map(a=>`<li>${a}</li>`).join('')}</ul>
+<h4>Sur la carte</h4><div class="maps">${x.maps.map(m=>`<a href="${gm(m+', Oman')}" target="_blank" rel="noopener">${pin}${esc(m)}</a>`).join('')}</div>
+</div></article>`}).join('');
+
+/* --- loop schematic --- */
+const P=[['Mascate',300,90,'2 + 3 nuits'],['Sur & Fins',550,250,'2 nuits'],['Nizwa',230,300,'1 nuit'],['Jebel Akhdar',270,200,'1 nuit'],['Jebel Shams',100,230,'1 nuit']];
+const ls=document.getElementById('loopsvg');
+const path='M300 90 C420 80 510 130 550 250 C480 330 340 340 230 300 C230 260 250 230 270 200 C220 190 150 200 100 230 C110 150 200 100 300 90';
+ls.innerHTML=`<path d="M10 40 C200 20 420 10 630 60 V20 H10Z" fill="var(--w1)" opacity=".18"/><path d="M380 10 C480 30 560 90 630 170 V0 H380Z" fill="var(--w1)" opacity=".18"/><text x="520" y="70" font-size="15" fill="var(--sea)" font-style="italic" font-family="Cormorant,serif">mer d'Oman</text><path d="${path}" fill="none" stroke="var(--sea)" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>`+
+[['Hajar',430,190],['Hajar',390,250]].map(([t,x,y])=>`<path d="M${x-40} ${y+10} l20 -22 12 10 14 -18 22 30z" fill="var(--m2)" opacity=".55"/>`).join('')+
+P.map(([n,x,y,s],i)=>{const up=i===0,ty=up?y-36:y+36;return `<circle cx="${x}" cy="${y}" r="11" fill="var(--card)" stroke="var(--sea)" stroke-width="3"/><circle cx="${x}" cy="${y}" r="4" fill="var(--teal)"/><text x="${x}" y="${ty}" text-anchor="middle" font-family="Cormorant,serif" font-weight="600" font-size="24" fill="var(--ink)" paint-order="stroke" stroke="var(--sand)" stroke-width="6">${n}</text><text x="${x}" y="${ty+(up?-24:20)}" text-anchor="middle" font-size="14" fill="var(--mute)" paint-order="stroke" stroke="var(--sand)" stroke-width="5">${s}</text>`}).join('')+
+`<text x="320" y="405" text-anchor="middle" font-size="13" fill="var(--mute)">Schéma, sans échelle</text>`;
+const ST=[['26–27 déc.','Mascate',2],['28–29 déc.','Sur & Fins',2],['30 déc.','Nizwa',1],['31 déc.','Jebel Akhdar',1],['1er janv.','Jebel Shams',1],['2–4 janv.','Mascate',3],['5 janv.','Départ',0]];
+document.getElementById('stages').innerHTML=ST.map(([d,p,n])=>`<li><span class="d">${d}</span><span class="p">${p}</span><span class="n">${'<i></i>'.repeat(n)}<em>${n?n+(n>1?' nuits':' nuit'):'vol retour'}</em></span></li>`).join('');
+
+/* --- countdown --- */
+const start=new Date('2026-12-26T00:00:00+04:00'),end=new Date('2027-01-06T00:00:00+04:00');
+const $=id=>document.getElementById(id);
+const tick=()=>{const t=Date.now();
+if(t<start){let s=Math.floor((start-t)/1000);$('cdD').textContent=Math.floor(s/86400);$('cdH').textContent=Math.floor(s%86400/3600);$('cdM').textContent=Math.floor(s%3600/60);$('cdS').textContent=s%60;}
+else if(t<end){const i=Math.min(D.length,Math.floor((t-start)/864e5)+1);$('cdLabel').textContent='Nous y sommes';$('cd').innerHTML=`<div><strong>J${i}</strong><span>sur 11</span></div><div style="text-align:left;align-self:center"><a class="btn" style="margin:0" href="#jour-${i}">Le programme du jour →</a></div>`;clearInterval(timer)}
+else{$('cdLabel').textContent='Le voyage est terminé';$('cd').innerHTML='<div><strong>♥</strong><span>des souvenirs plein la tête</span></div>';clearInterval(timer)}};
+const timer=setInterval(tick,1000);tick();
+
+/* --- checklists --- */
+const C1=['Location du 4×4 (confirmé par écrit)','Hôtel à Mascate, 26–28 déc.','Hébergement à Sur ou Ras Al Hadd, 28–30 déc.','Hébergement à Nizwa, 30 déc.','Hôtel au Jebel Akhdar + dîner du réveillon','Hôtel au Jebel Shams, 1er janv.','Hôtel à Mascate, 2–5 janv.','Visite des tortues à Ras Al Jinz','Excursion snorkeling aux Daymaniyat','Assurance voyage','Permis de conduire (et permis international)'];
+const C2=['Passeports valides plus de 6 mois','Maillots et tee-shirts anti-UV','Chaussures d\'eau','Masques et tubas','Sac étanche','Chaussures de randonnée','Doudoune légère et bonnet','Tenues couvrantes et foulard','Crème solaire minérale','Lampe frontale','Adaptateur prise type G (britannique)','Gourdes'];
+let saved={};try{saved=JSON.parse(localStorage.getItem('oman-checks')||'{}')}catch(e){}
+const draw=(el,arr,k,bar)=>{el.innerHTML=arr.map((t,i)=>`<li><label><input type="checkbox" id="${k}-${i}" ${saved[k+'-'+i]?'checked':''}><span>${t}</span></label></li>`).join('');const up=()=>{const n=arr.filter((_,i)=>saved[k+'-'+i]).length;$(bar).style.width=(n/arr.length*100)+'%'};up();
+el.addEventListener('change',e=>{saved[e.target.id]=e.target.checked;try{localStorage.setItem('oman-checks',JSON.stringify(saved))}catch(_){}up()})};
+draw($('ck1'),C1,'r',"pb1");draw($('ck2'),C2,'v',"pb2");
+
+/* --- active chip --- */
+const chips=[...document.querySelectorAll('.chips a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){chips.forEach(c=>c.classList.toggle('on',c.getAttribute('href')==='#'+e.target.id));const a=chips.find(c=>c.classList.contains('on'));a&&a.parentNode.scrollTo({left:a.offsetLeft-20,behavior:'smooth'})}}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('.day').forEach(d=>io.observe(d));
+addEventListener('claude:export',e=>e.detail.setRows('#ck1',C1.map((t,i)=>({'Réservation':t,'Fait':saved['r-'+i]?'oui':'non'}))));
+}
+</script>
+</body>
+</html>
