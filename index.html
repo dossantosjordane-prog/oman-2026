@@ -99,6 +99,7 @@ nav a:hover,nav a:focus-visible{background:var(--sand)}
 .stages .n{display:flex;gap:4px}
 .stages .n i{width:14px;height:14px;border-radius:50%;background:var(--sea)}
 .stages .n em{font-style:normal;font-size:14px;color:var(--mute);margin-left:6px}
+@media(max-width:600px){.stages li{grid-template-columns:6.5em minmax(0,1fr);row-gap:2px}.stages .n{grid-column:2}}
 /* days */
 .chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:thin;position:sticky;top:56px;z-index:10;background:var(--bg);margin-inline:-2px}
 .chips a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:10px 14px;font-size:14px;min-height:44px;display:flex;align-items:center;gap:6px;background:var(--card)}
@@ -227,12 +228,12 @@ footer p{margin:10px auto 0;max-width:56ch}
 <div><strong id="cdS">–</strong><span>secondes</span></div>
 </div>
 <div class="facts">
-<div><b>10</b><span>nuits</span></div><div><b>11</b><span>jours</span></div><div><b>≈ 1 100</b><span>km en voiture</span></div><div><b>6</b><span>étapes</span></div>
+<div><b>10</b><span>nuits</span></div><div><b>11</b><span>jours</span></div><div><b>≈ 900</b><span>km en voiture</span></div><div><b>1</b><span>guide en montagne</span></div>
 </div>
 </div>
 <div>
 <h2>Mer turquoise, wadis et montagnes</h2>
-<p class="lead">Une boucle au départ de Mascate : la capitale blanche face à la mer, la côte sauvage entre Fins et Sur avec ses wadis émeraude et ses tortues, puis l'intérieur – Nizwa et son fort, les terrasses fleuries du Jebel Akhdar, le Grand Canyon d'Arabie au Jebel Shams – avant trois jours de mer et de snorkeling pour finir à Mascate. Pas de désert : de l'eau, de la roche et des villages de terre.</p>
+<p class="lead">Une boucle au départ de Mascate : la capitale blanche face à la mer et le snorkeling aux îles Daymaniyat, la côte sauvage entre Fins et Sur avec ses wadis émeraude et ses tortues, puis l'intérieur – Nizwa, ses forts et ses villages de terre, et deux jours avec un guide sur les terrasses fleuries du Jebel Akhdar – avant un dernier soir à Mascate. Pas de désert : de l'eau, de la roche et des villages de terre.</p>
 <a class="btn" href="#itineraire">Voir l'itinéraire jour par jour <span aria-hidden="true">→</span></a>
 </div>
 </div>
@@ -288,9 +289,9 @@ footer p{margin:10px auto 0;max-width:56ch}
 <p class="tk-foot">À présenter au comptoir : permis de conduire, pièce d'identité et carte bancaire utilisée pour réserver, au nom du conducteur principal, plus une copie de la confirmation.</p>
 </article>
 <div class="warn">
-<h3>Deux choses à corriger</h3>
-<div class="w1"><b>Ce n'est pas un 4×4.</b><p>La réservation est une citadine. Or la police contrôle la route du Jebel Akhdar au pied de la montagne et n'y laisse monter que les 4×4 : sans 4×4, impossible d'y aller le 31 décembre. Un 4×4 est aussi recommandé pour le Jebel Shams et le haut du Wadi Tiwi.</p><p><b>À faire :</b> contacter Avis pour passer en catégorie SUV 4×4 (4WD) avant le départ.</p></div>
-<div class="w1"><b>Le retour est trop tard.</b><p>Retour prévu à 14 h 00 pour un vol à 14 h 45 : c'est impossible. Il faut être enregistré vers 11 h 45.</p><p><b>À faire :</b> avancer le retour au 5 janvier vers 11 h 00.</p></div>
+<h3>À savoir</h3>
+<div class="w1"><b>Une citadine, et ça suffit.</b><p>Le guide monte au Jebel Akhdar dans son propre 4×4 et la voiture reste à Nizwa. Les autres routes du programme sont goudronnées. Seul le haut du Wadi Tiwi est réservé aux 4×4 : s'arrêter en bas.</p></div>
+<div class="w1"><b>Le retour est trop tard : à corriger.</b><p>Retour prévu à 14 h 00 pour un vol à 14 h 45 : c'est impossible. Il faut être enregistré vers 11 h 45.</p><p><b>À faire :</b> avancer le retour au 5 janvier vers 11 h 00.</p></div>
 </div>
 </div>
 <p class="note">Conduite à droite, radars très nombreux, carburant bon marché. Éviter de rouler de nuit hors des villes (dromadaires et ânes sur la route). Faire le plein avant chaque montée en montagne. 1 OMR ≈ 2,4 €.</p>
@@ -299,9 +300,9 @@ footer p{margin:10px auto 0;max-width:56ch}
 
 <section class="band loop" id="boucle">
 <div class="wrap">
-<div class="head"><h2>La boucle, étape par étape</h2><p>Six étapes, dans cet ordre exact, et le nombre de nuits à chacune.</p></div>
+<div class="head"><h2>La boucle, étape par étape</h2><p>Les nuits du 30 décembre au 3 janvier sont encore à définir entre Sur, Nizwa et le Jebel Akhdar.</p></div>
 <div class="loopgrid">
-<svg class="loopsvg" id="loopsvg" viewBox="0 0 640 420" role="img" aria-label="Schéma de la boucle : Mascate, Sur et Fins, Nizwa, Jebel Akhdar, Jebel Shams, retour à Mascate"></svg>
+<svg class="loopsvg" id="loopsvg" viewBox="0 0 640 420" role="img" aria-label="Schéma de la boucle : Mascate, Fins et Tiwi, Nizwa, Jebel Akhdar, retour à Mascate"></svg>
 <ol class="stages" id="stages"></ol>
 </div>
 </div>
@@ -323,7 +324,7 @@ footer p{margin:10px auto 0;max-width:56ch}
  <div class="pc">
 <h3>Météo fin décembre</h3>
 <div class="big"><div><b>≈ 26°</b><span>journée sur la côte</span></div><div><b>≈ 24°</b><span>eau de mer</span></div><div><b>5–15°</b><span>montagnes, nuit/jour</span></div></div>
-<p>La meilleure saison : soleil, peu d'humidité. Au Jebel Akhdar et au Jebel Shams (2 000 m et plus), il fait froid la nuit du 31 et du 1er : prévoir doudoune légère et bonnet. Soleil couché vers 17 h 45.</p>
+<p>La meilleure saison : soleil, peu d'humidité. Au Jebel Akhdar (2 000 m), il fait froid les nuits du 2 et du 3 janvier : prévoir doudoune légère et bonnet. Soleil couché vers 17 h 45.</p>
 <p class="note">Valeurs moyennes, à titre indicatif.</p>
 </div>
 <div class="pc">
@@ -359,7 +360,7 @@ footer p{margin:10px auto 0;max-width:56ch}
 
 <footer class="band">
 <h2>Bon voyage, Jordane &amp; Kaïna</h2>
-<p>Mascate · Fins · Sur · Nizwa · Jebel Akhdar · Jebel Shams · Mascate</p>
+<p>Mascate · Fins · Tiwi · Sur · Nizwa · Jebel Akhdar · Mascate</p>
 </footer>
 
 <script>
@@ -386,103 +387,103 @@ const scene=(k,i)=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid sli
 
 /* --- days --- */
 const D=[
-{d:'2026-12-26',fl:'Vol WY 132 · départ Paris CDG ven. 25 déc. 21 h 10 → arrivée Mascate 07 h 10',w:'Samedi',t:'Atterrissage et premier coucher de soleil',p:'Mascate',sc:'plane',
-dr:'Vol WY 132 parti de Paris la veille à 21 h 10, arrivée à 07 h 10. Aéroport → corniche de Mutrah : environ 30 min (35 km).',
-prog:[['07 h 10','Atterrissage du vol WY 132. Passeport, bagages.'],['7 h 45','Retrait de la voiture au comptoir Avis de l\'aéroport (ouvert 24 h/24), puis achat d\'une carte SIM locale (Omantel ou Ooredoo) dans le hall des arrivées.'],['9 h 30','Petit-déjeuner, dépôt des bagages à l\'hôtel.'],['Midi','Grasse matinée rattrapée : sieste, piscine ou plage après la nuit en avion.'],['Fin de journée','Balade sur la corniche de Mutrah au coucher du soleil, le port, les dhows et les montagnes rousses derrière.'],['Soir','Plongée dans le souk de Mutrah (encens, lampes, argent) puis premier dîner omanais.']],
-acts:['Corniche de Mutrah','Souk de Mutrah','Fort de Mutrah vu depuis le port'],
+{d:'2026-12-26',fl:'Vol WY 132 · départ Paris CDG ven. 25 déc. 21 h 10 → arrivée Mascate 07 h 10',w:'Samedi',t:'Atterrissage, Grande Mosquée et Mutrah',p:'Mascate',sc:'mosque',
+dr:'Aéroport → Grande Mosquée : 15 min. Mosquée → Crowne Plaza (Qurum) : 15 min. Qurum → corniche de Mutrah : 20 min.',
+prog:[['07 h 10','Atterrissage du vol WY 132. Passeport, bagages.'],['7 h 45','Retrait de la voiture au comptoir Avis de l\'aéroport (ouvert 24 h/24), achat d\'une carte SIM locale (Omantel ou Ooredoo).'],['8 h 45','Grande Mosquée Sultan Qaboos, sur la route de l\'hôtel : le lustre, le tapis géant, les cours de marbre. Ouverte aux visiteurs le matin jusqu\'à 11 h, sauf le vendredi.'],['11 h','Crowne Plaza : dépôt des bagages, petit-déjeuner, piscine à débordement face à la mer.'],['14 h','Entrée dans la chambre, sieste après la nuit en avion.'],['Fin de journée','Corniche de Mutrah au coucher du soleil, puis le souk : encens, lampes, argent.'],['Soir','Premier dîner omanais.']],
+acts:['Grande Mosquée Sultan Qaboos','Corniche de Mutrah','Souk de Mutrah'],
 food:[['Bait Al Luban','cuisine omanaise sur la corniche de Mutrah, terrasse face au port'],['Marchands de karak et de shawarma','le long de la corniche, pour grignoter']],
-stay:{n:'Mascate, 2 nuits (26 et 27 déc.)',o:[['Al Bustan Palace, a Ritz-Carlton Hotel','palais face à une crique, entre la vieille ville et les plages'],['Shangri-La Barr Al Jissah','trois hôtels sur une baie, plage et snorkeling'],['Hôtel près de Mutrah','pratique pour la corniche et le souk à pied']]},
-tips:['Nuit courte dans l\'avion : demander un early check-in à l\'hôtel, ou réserver la chambre dès la nuit du 25 pour l\'avoir à l\'arrivée.','Au comptoir Avis : permis, pièce d\'identité, carte bancaire de la réservation et confirmation imprimée.','Le souk est plus animé après 17 h ; il ferme en partie en milieu de journée.'],
-maps:['Muscat International Airport','Mutrah Corniche','Mutrah Souq','Bait Al Luban Muscat']},
+stay:{n:'Crowne Plaza Muscat · réservé, 2 nuits (26 et 27 déc.)',o:[['Crowne Plaza Muscat','Qurum Heights, sur la falaise au-dessus de la plage de Qurum. Arrivée 14 h, départ 12 h. Réception : +968 2466 0660']]},
+tips:['Mosquée : bras et jambes couverts pour les deux, foulard pour Kaïna (abayas prêtées sur place). On y entre jusqu\'à 11 h.','Demander une arrivée anticipée au Crowne Plaza : l\'entrée en chambre est à 14 h.','Au comptoir Avis : permis, pièce d\'identité, carte bancaire de la réservation et confirmation.'],
+maps:['Muscat International Airport','Sultan Qaboos Grand Mosque','Crowne Plaza Muscat','Mutrah Corniche','Mutrah Souq','Bait Al Luban Muscat']},
 
-{d:'2026-12-27',w:'Dimanche',t:'La Grande Mosquée et le vieux Mascate',p:'Mascate',sc:'mosque',
-dr:'Trajets en ville de 15 à 30 min entre chaque visite.',
-prog:[['8 h','Grande Mosquée Sultan Qaboos à l\'ouverture (visites non-musulmans le matin, sauf vendredi) : le lustre, le tapis géant, les cours de marbre.'],['11 h','Opéra Royal, son architecture et ses jardins (visites guidées certains jours).'],['Déjeuner','Cuisine omanaise à Madinat Sultan Qaboos.'],['Après-midi','Vieux Mascate : palais Al Alam, forts portugais Jalali et Mirani, musée Bait Al Zubair.'],['Fin de journée','Plage de Qurum ou point de vue de Riyam sur la baie.']],
-acts:['Grande Mosquée Sultan Qaboos','Opéra Royal','Palais Al Alam','Musée Bait Al Zubair','Plage de Qurum'],
-food:[['Kargeen Caffe','jardin à la lanterne, shuwa et mezzés, Madinat Sultan Qaboos'],['Ubhar','cuisine omanaise revisitée, quartier de Bareeq Al Shatti'],['Bin Ateeq','chaîne omanaise traditionnelle, repas assis au sol']],
-stay:{n:'Même hôtel que la veille',o:[]},
-tips:['Mosquée : bras et jambes couverts pour les deux, foulard pour Kaïna (abayas prêtées sur place). Arriver avant 9 h, sortie obligatoire à 11 h.','Le palais Al Alam se visite seulement de l\'extérieur.'],
-maps:['Sultan Qaboos Grand Mosque','Royal Opera House Muscat','Al Alam Palace','Bait Al Zubair Museum','Qurum Beach','Kargeen Caffe Muscat']},
+{d:'2026-12-27',w:'Dimanche',t:'Snorkeling aux îles Daymaniyat',p:'Mascate',sc:'island',
+dr:'Crowne Plaza → marina Al Mouj : 25 min. Puis 45 min à 1 h de bateau.',
+prog:[['8 h','Départ en bateau vers la réserve naturelle des îles Daymaniyat.'],['Matinée','Deux ou trois arrêts snorkeling : tortues, raies, poissons-perroquets et récifs de coraux, souvent des dauphins sur la route.'],['Midi','Pause sur une plage de sable blanc de l\'archipel.'],['14 h','Retour à la marina, piscine de l\'hôtel.'],['Fin de journée','Plage de Qurum au pied de l\'hôtel, au coucher du soleil.'],['Soir','Dîner à Madinat Sultan Qaboos.']],
+acts:['Îles Daymaniyat','Snorkeling avec les tortues','Plage de Qurum'],
+food:[['Restaurants de la marina Al Mouj','après le retour en bateau'],['Kargeen Caffe','jardin à la lanterne, shuwa et mezzés, Madinat Sultan Qaboos'],['Ubhar','cuisine omanaise revisitée, à 10 min de l\'hôtel']],
+stay:{n:'Crowne Plaza Muscat',o:[]},
+tips:['Réserver l\'excursion à l\'avance auprès d\'un opérateur agréé (permis de la réserve inclus).','Crème solaire minérale (protège le corail) et tee-shirt anti-UV.','Si la mer est agitée, échanger avec le jour 1 : visites en ville le 27, bateau un autre jour.'],
+maps:['Daymaniyat Islands','Al Mouj Marina Muscat','Qurum Beach','Kargeen Caffe Muscat']},
 
-{d:'2026-12-28',w:'Lundi',t:'Bimmah, Fins et le Wadi Shab',p:'Région de Sur et Fins',sc:'wadi',
-dr:'Mascate → Bimmah : 1 h 30 (130 km, autoroute côtière). Bimmah → Fins : 15 min. Fins → Wadi Shab : 15 min. Wadi Shab → Sur : 40 min.',
-prog:[['7 h 30','Départ de Mascate par l\'autoroute côtière, vues sur la mer et les montagnes.'],['9 h','Gouffre de Bimmah : bassin d\'eau turquoise dans un cratère calcaire, baignade.'],['10 h 30','Wadi Shab : barque pour traverser (quelques rials), 45 min de marche entre les falaises et les palmiers, puis baignade de bassin en bassin jusqu\'à la grotte à cascade, accessible en nageant par une fente dans la roche.'],['15 h','Déjeuner tardif, puis plage de Fins : sable blanc, eau limpide, rochers noirs.'],['Soir','Arrivée à l\'hébergement, dîner de poisson grillé.']],
+{d:'2026-12-28',w:'Lundi',t:'Bimmah, Fins et le Wadi Shab',p:'Côte de Fins et Tiwi',sc:'wadi',
+dr:'Qurum → gouffre de Bimmah : 1 h 30 (130 km, autoroute côtière). Bimmah → Fins : 15 min. Fins → Wadi Shab : 15 min.',
+prog:[['7 h 30','Départ de Mascate par l\'autoroute côtière, mer d\'un côté et montagnes de l\'autre.'],['9 h','Gouffre de Bimmah : bassin turquoise dans un cratère calcaire, baignade.'],['10 h 30','Wadi Shab : barque pour traverser, 45 min de marche entre les falaises et les palmiers, puis baignade de bassin en bassin jusqu\'à la grotte à cascade, accessible en nageant.'],['15 h','Arrivée à l\'Airbnb, déjeuner tardif.'],['Fin de journée','Plage de Fins : sable blanc, eau limpide, rochers noirs.']],
 acts:['Gouffre de Bimmah','Wadi Shab et sa grotte','Plage de Fins'],
-food:[['Pique-nique','à prévoir pour le Wadi Shab : pas de restaurant à l\'intérieur'],['Restaurants de poisson grillé','sur la corniche de Sur et à Al Ayjah']],
-stay:{n:'Alternative à Tiwi : Sur ou Ras Al Hadd, 2 nuits (28 et 29 déc.)',o:[['Sur Plaza Hotel','en ville, à 40 min du Wadi Shab, base pratique pour les deux jours'],['Sur Grand Hotel','sur la corniche de Sur, vue mer'],['Ras Al Jinz Turtle Reserve (lodge)','au cœur de la réserve, idéal pour les tortues, à 50 min de Sur'],['Turtle Beach Resort, Ras Al Hadd','simple, au bord de la plage, près de la réserve']]},
-tips:['Arriver au Wadi Shab avant 11 h, avant les groupes. Dernière barque retour vers 17 h, à vérifier sur place.','Chaussures d\'eau, sac étanche pour le téléphone : il faut nager pour la grotte.','Hébergement conseillé : un seul hôtel à Sur pour les deux nuits, plus central que Fins (peu d\'hôtels).'],
-maps:['Bimmah Sinkhole','Fins Beach','Wadi Shab','Sur Plaza Hotel','Sur Grand Hotel','Ras Al Jinz Turtle Reserve']},
+food:[['Pique-nique','à prévoir pour le Wadi Shab : pas de restaurant à l\'intérieur'],['Courses à Quriyat','sur la route, pour cuisiner à l\'Airbnb']],
+stay:{n:'Airbnb · réservé, 2 nuits (28 et 29 déc.)',o:[['Notre Airbnb','région de Fins et Tiwi',`https://www.airbnb.fr/rooms/1380812528986495838`]]},
+tips:['Arriver au Wadi Shab avant 11 h, avant les groupes. Dernière barque retour vers 17 h, à vérifier sur place.','Chaussures d\'eau et sac étanche pour le téléphone : il faut nager pour la grotte.','Quitter le Crowne Plaza tôt : le départ est à 12 h, mais la journée commence à 7 h 30.'],
+maps:['Bimmah Sinkhole','Fins Beach','Wadi Shab','Quriyat']},
 
-{d:'2026-12-29',w:'Mardi',t:'Wadi Tiwi, Sur et les tortues',p:'Région de Sur et Fins',sc:'coast',
-dr:'Sur → Wadi Tiwi : 30 min. Wadi Tiwi → Sur : 30 min. Sur → Ras Al Jinz : 50 min.',
-prog:[['8 h','Wadi Tiwi : route étroite entre les plantations de palmiers et de bananiers jusqu\'aux villages perchés. Le haut du wadi se fait en 4×4.'],['Midi','Retour vers Sur, déjeuner.'],['Après-midi','Sur : chantier des dhows (boutres construits à la main), phare et village d\'Al Ayjah, vue depuis les tours de guet.'],['Soir','Réserve des tortues de Ras Al Jinz : visite guidée de nuit sur la plage pour voir les tortues vertes pondre ou les bébés rejoindre la mer.']],
+{d:'2026-12-29',w:'Mardi',t:'Wadi Tiwi et Sur',p:'Côte de Fins et Tiwi',sc:'coast',
+dr:'Airbnb → Wadi Tiwi : 15 à 20 min. Tiwi → Sur : 40 min. Sur → Ras Al Jinz : 50 min.',
+prog:[['8 h','Wadi Tiwi : route étroite entre les palmiers et les bananiers. S\'arrêter en bas avec la citadine : le haut du wadi est réservé aux 4×4.'],['11 h','Route vers Sur, déjeuner de poisson.'],['Après-midi','Sur : chantier des dhows (boutres construits à la main), phare et village d\'Al Ayjah, vue depuis les tours de guet.'],['Soir, en option','Tortues de Ras Al Jinz, visite guidée de nuit. Compter 1 h 30 de route pour rentrer à l\'Airbnb ensuite.']],
 acts:['Wadi Tiwi','Chantier des dhows de Sur','Phare d\'Al Ayjah','Tortues de Ras Al Jinz'],
 food:[['Poisson du jour','dans les restaurants de la corniche de Sur'],['Restaurant de la réserve','sur place à Ras Al Jinz, avant la visite du soir']],
-stay:{n:'Même hébergement que la veille',o:[]},
-tips:['Réserver la visite des tortues à l\'avance (places limitées). Il y a aussi une sortie à l\'aube.','Pas de flash ni de lampe sur la plage des tortues.','Dans le Wadi Tiwi, se garer avant les passages les plus étroits si la route est encombrée.'],
+stay:{n:'Airbnb, 2e nuit',o:[]},
+tips:['Réserver la visite des tortues à l\'avance (places limitées). Pas de flash ni de lampe sur la plage.','Si vous dormez à Sur le 30, faire les tortues ce soir-là pour éviter la route de nuit.'],
 maps:['Wadi Tiwi','Sur Dhow Factory','Al Ayjah Lighthouse','Ras Al Jinz Turtle Reserve']},
 
-{d:'2026-12-30',w:'Mercredi',t:'Wadi Bani Khalid, route vers Nizwa',p:'Nizwa',sc:'fort',
-dr:'Sur → Wadi Bani Khalid : 1 h 45 (150 km). Wadi Bani Khalid → Nizwa : 2 h 30 (210 km). Environ 4 h 15 de route au total.',
-prog:[['8 h','Départ de Sur vers l\'intérieur des terres.'],['10 h','Wadi Bani Khalid : bassins vert émeraude entourés de palmiers, baignade, petite marche jusqu\'à la grotte de Moqal.'],['13 h','Déjeuner au wadi puis route vers Nizwa par Ibra.'],['17 h','Arrivée à Nizwa, promenade dans le vieux quartier Harat Al Aqr, au pied du fort.'],['Soir','Dîner à Nizwa.']],
+{d:'2026-12-30',w:'Mercredi',t:'Wadi Bani Khalid, route vers l\'intérieur',p:'Sur ou Nizwa · à définir',sc:'wadi',
+dr:'Tiwi → Wadi Bani Khalid : 2 h 15 (180 km). Wadi Bani Khalid → Nizwa : 2 h 30 (210 km). Variante : nuit à Sur (40 min de Tiwi).',
+prog:[['8 h','Départ de l\'Airbnb vers l\'intérieur des terres.'],['10 h 30','Wadi Bani Khalid : bassins vert émeraude entourés de palmiers, baignade, marche jusqu\'à la grotte de Moqal.'],['13 h','Déjeuner au wadi, puis route vers Nizwa par Ibra.'],['17 h','Arrivée à Nizwa, promenade dans le vieux quartier Harat Al Aqr.'],['Variante','Rester à Sur ce soir pour les tortues, et faire Wadi Bani Khalid et la route de Nizwa le 31.']],
 acts:['Wadi Bani Khalid','Grotte de Moqal','Harat Al Aqr, Nizwa'],
 food:[['Restaurant du Wadi Bani Khalid','simple, près des bassins'],['Bin Ateeq Nizwa','cuisine omanaise traditionnelle']],
-stay:{n:'Nizwa, 1 nuit (30 déc.)',o:[['Maison d\'hôtes à Harat Al Aqr','maisons de terre restaurées dans le vieux quartier, à pied du fort et du souk'],['Golden Tulip Nizwa','hôtel classique avec piscine, à la sortie de la ville']]},
-tips:['Wadi Bani Khalid est plus fréquenté que le Wadi Shab : arriver tôt.','Seul long trajet du voyage : faire le plein à Sur.'],
-maps:['Wadi Bani Khalid','Moqal Cave','Harat Al Aqr Nizwa','Bin Ateeq Nizwa','Golden Tulip Nizwa']},
+stay:{n:'À définir : Sur ou Nizwa',o:[['Maison d\'hôtes à Harat Al Aqr, Nizwa','maisons de terre restaurées, à pied du fort et du souk'],['Golden Tulip Nizwa','hôtel avec piscine, à la sortie de la ville'],['Sur Plaza Hotel','si vous restez à Sur']]},
+tips:['Wadi Bani Khalid est très fréquenté : arriver avant 11 h.','Seul long trajet du voyage : faire le plein avant de partir.'],
+maps:['Wadi Bani Khalid','Moqal Cave','Harat Al Aqr Nizwa','Golden Tulip Nizwa','Sur Plaza Hotel']},
 
-{d:'2026-12-31',w:'Jeudi',t:'Nizwa puis le Jebel Akhdar pour le réveillon',p:'Jebel Akhdar',sc:'terraces',
-dr:'Nizwa → Birkat Al Mouz : 20 min. Birkat Al Mouz → Jebel Akhdar (Saiq) : 40 min, montée raide, contrôle de police au pied.',
-prog:[['8 h','Fort de Nizwa et sa grande tour ronde, vue sur l\'oasis. Puis le souk : dattes, halwa, poteries, khanjars.'],['11 h','Birkat Al Mouz : village abandonné et falaj (canal d\'irrigation classé UNESCO) au milieu des bananiers.'],['13 h','Montée au Jebel Akhdar, la montagne verte, à 2 000 m.'],['15 h','Randonnée des villages en terrasses : Al Ayn, Al Aqr et Sayq, entre grenadiers et rosiers, environ 2 h.'],['Coucher du soleil','Diana\'s Point, au bord du canyon.'],['Soir','Dîner du réveillon à l\'hôtel.']],
-acts:['Fort de Nizwa','Souk de Nizwa','Birkat Al Mouz','Villages en terrasses','Diana\'s Point'],
-food:[['Cafés du souk de Nizwa','karak et halwa omanaise'],['Dîner du Nouvel An à l\'hôtel','à réserver à l\'avance, places prises vite pour le 31']],
-stay:{n:'Jebel Akhdar, 1 nuit (31 déc.)',o:[['Anantara Al Jabal Al Akhdar','au bord de la falaise, piscine à débordement face au canyon'],['Alila Jabal Akhdar','architecture de pierre, au calme'],['Sahab Hotel','plus simple, terrasses avec vue sur les villages']]},
-tips:['4×4 obligatoire : la police contrôle au pied de la montagne et refait demi-tour aux autres voitures.','Il fait frais : 10 à 15 °C la journée, parfois 5 °C la nuit.','Le sentier des villages est ombragé et facile, mais avec des marches irrégulières.'],
-maps:['Nizwa Fort','Nizwa Souq','Birkat Al Mouz','Al Ayn Jebel Akhdar','Diana\'s Point Jebel Akhdar','Anantara Al Jabal Al Akhdar','Alila Jabal Akhdar']},
+{d:'2026-12-31',w:'Jeudi',t:'Nizwa, son fort et le réveillon',p:'Nizwa · à définir',sc:'fort',
+dr:'En ville à pied. Nizwa → Birkat Al Mouz : 20 min. Nizwa → château de Jabrin : 45 min.',
+prog:[['8 h','Fort de Nizwa et sa grande tour ronde, vue sur l\'oasis.'],['10 h','Le souk : dattes, halwa, poteries, khanjars.'],['12 h','Birkat Al Mouz : village abandonné et falaj (canal d\'irrigation classé UNESCO) au milieu des bananiers.'],['15 h','Château de Jabrin, le plus beau palais d\'Oman : plafonds peints, terrasses.'],['Soir','Dîner du réveillon.']],
+acts:['Fort de Nizwa','Souk de Nizwa','Birkat Al Mouz','Château de Jabrin'],
+food:[['Cafés du souk de Nizwa','karak et halwa omanaise'],['Dîner du Nouvel An','à réserver à l\'avance dans votre hôtel']],
+stay:{n:'À définir : Nizwa',o:[]},
+tips:['Le réveillon n\'est pas une fête omanaise : seuls les hôtels organisent un dîner. Réserver tôt.','Dans le souk, marchander fait partie du jeu.'],
+maps:['Nizwa Fort','Nizwa Souq','Birkat Al Mouz','Jabreen Castle']},
 
-{d:'2027-01-01',w:'Vendredi',t:'Bahla, Misfat et le Jebel Shams',p:'Jebel Shams',sc:'canyon',
-dr:'Jebel Akhdar → Nizwa : 50 min. Nizwa → Bahla : 35 min. Bahla → Al Hamra : 25 min. Al Hamra → Jebel Shams : 1 h, dernier tronçon en lacets.',
-prog:[['6 h 15','Pour les courageux : descente vers Nizwa pour le marché aux chèvres du vendredi matin (environ 7 h–9 h), spectacle unique.'],['10 h','Fort de Bahla (UNESCO) et ses remparts de terre, horaires réduits le vendredi.'],['12 h','Al Hamra : vieilles maisons de terre sur plusieurs étages, musée vivant Bait Al Safah.'],['14 h','Misfat Al Abriyeen : village accroché à la roche, ruelles et jardins le long du falaj.'],['16 h 30','Montée au Jebel Shams, la plus haute montagne d\'Oman.'],['Coucher du soleil','Au bord du Wadi Ghul, le « Grand Canyon d\'Arabie ».']],
-acts:['Marché aux chèvres de Nizwa','Fort de Bahla','Al Hamra et Bait Al Safah','Misfat Al Abriyeen','Canyon du Wadi Ghul'],
-food:[['Bait Al Safah, Al Hamra','café et pain omanais préparés devant vous'],['Dîner à l\'hôtel','seule option au Jebel Shams, réserver']],
-stay:{n:'Jebel Shams, 1 nuit (1er janv.)',o:[['Jebel Shams Resort','chalets à quelques minutes du bord du canyon'],['Sama Heights Resort','lodge sur le plateau, belles vues']]},
-tips:['Vendredi : de nombreux sites ferment en fin de matinée pour la prière. Vérifier les horaires de Bahla.','Nuit très froide au Jebel Shams, souvent proche de 0 °C : doudoune et bonnet.','Respecter l\'intimité des habitants à Misfat : tenue couverte, pas de photos des personnes sans demander.'],
-maps:['Nizwa Goat Market','Bahla Fort','Bait Al Safah Al Hamra','Misfat Al Abriyeen','Jebel Shams Resort','Sama Heights Resort']},
+{d:'2027-01-01',w:'Vendredi',t:'Marché aux chèvres, Bahla et Misfat',p:'Autour de Nizwa · à définir',sc:'canyon',
+dr:'Nizwa → Bahla : 35 min. Bahla → Al Hamra : 25 min. Al Hamra → Misfat : 15 min. Retour Nizwa : 45 min.',
+prog:[['7 h','Marché aux chèvres de Nizwa, le vendredi matin seulement : enchères à la criée autour d\'un cercle, spectacle unique.'],['10 h','Fort de Bahla (UNESCO) et ses remparts de terre. Horaires réduits le vendredi.'],['12 h','Al Hamra : maisons de terre sur plusieurs étages, musée vivant Bait Al Safah.'],['14 h','Misfat Al Abriyeen : village accroché à la roche, ruelles et jardins le long du falaj.'],['Soir','Retour à Nizwa.']],
+acts:['Marché aux chèvres de Nizwa','Fort de Bahla','Al Hamra et Bait Al Safah','Misfat Al Abriyeen'],
+food:[['Bait Al Safah, Al Hamra','café et pain omanais préparés devant vous'],['Bin Ateeq Nizwa','pour le dîner']],
+stay:{n:'À définir : Nizwa',o:[]},
+tips:['Vendredi : beaucoup de sites ferment en fin de matinée pour la prière.','À Misfat, tenue couverte et pas de photos des habitants sans demander.'],
+maps:['Nizwa Goat Market','Bahla Fort','Bait Al Safah Al Hamra','Misfat Al Abriyeen']},
 
-{d:'2027-01-02',w:'Samedi',t:'Balcony Walk et retour vers la mer',p:'Mascate',sc:'canyon',
-dr:'Jebel Shams → Mascate : 3 h 30 (240 km).',
-prog:[['7 h 30','Balcony Walk (sentier W6) : sentier en corniche au-dessus du canyon jusqu\'au village abandonné d\'As Sab, environ 3 h aller-retour, sans dénivelé majeur.'],['11 h','Retour à l\'hôtel, départ vers Mascate.'],['Après-midi','Route, pause déjeuner à Nizwa ou Bahla.'],['Soir','Installation à Mascate, dîner face à la mer.']],
-acts:['Balcony Walk W6','Village abandonné d\'As Sab'],
-food:[['The Beach Restaurant, The Chedi','dîner les pieds presque dans le sable'],['Turkish House','poissons et mezzés, très populaire']],
-stay:{n:'Mascate, 3 nuits (2, 3 et 4 janv.)',o:[['Kempinski Hotel Muscat','à Al Mouj, à deux pas de la marina des excursions'],['The Chedi Muscat','jardins, piscine de 100 m, plage'],['Shangri-La Barr Al Jissah','plage privée et snorkeling devant l\'hôtel']]},
-tips:['Partir tôt : le sentier est à l\'ombre le matin, et la route vers Mascate est longue.','Le sentier est étroit par endroits avec du vide, mais bien tracé ; bonnes chaussures.'],
-maps:['Balcony Walk Jebel Shams','As Sab abandoned village','The Chedi Muscat','Kempinski Hotel Muscat']},
+{d:'2027-01-02',w:'Samedi',t:'Jebel Akhdar avec notre guide',p:'Jebel Akhdar · à définir',sc:'terraces',
+dr:'Le guide vient vous chercher à Nizwa, la voiture reste garée. Nizwa → plateau de Saiq : 1 h en 4×4.',
+prog:[['8 h','Départ avec le guide en 4×4. Contrôle de police au pied de la montagne.'],['10 h','Wadi Bani Habib : village abandonné dans les noyers, au fond d\'une gorge.'],['13 h','Déjeuner sur le plateau.'],['14 h 30','Randonnée des villages en terrasses : Al Ayn, Al Aqr et Sayq, entre grenadiers et rosiers, environ 2 h.'],['Coucher du soleil','Diana\'s Point, au bord du canyon.']],
+acts:['Wadi Bani Habib','Villages en terrasses','Diana\'s Point'],
+food:[['Restaurants des hôtels','les seules vraies tables sur la montagne'],['Sahab Hotel','terrasse avec vue sur les villages']],
+stay:{n:'À définir : montagne ou retour à Nizwa',o:[['Anantara Al Jabal Al Akhdar','au bord de la falaise, piscine face au canyon'],['Alila Jabal Akhdar','architecture de pierre, au calme'],['Sahab Hotel','plus simple, vue sur les villages']]},
+tips:['Voir avec le guide un parking sûr pour la voiture à Nizwa (hôtel ou parking surveillé).','Il fait frais là-haut : 10 à 15 °C le jour, parfois 5 °C la nuit.','Le sentier des villages a des marches irrégulières : bonnes chaussures.'],
+maps:['Birkat Al Mouz','Wadi Bani Habib','Al Ayn Jebel Akhdar','Diana\'s Point Jebel Akhdar','Sahab Hotel Jebel Akhdar']},
 
-{d:'2027-01-03',w:'Dimanche',t:'Snorkeling aux îles Daymaniyat',p:'Mascate',sc:'island',
-dr:'Hôtel → marina Al Mouj ou Seeb : 20 à 30 min. Puis 45 min à 1 h de bateau.',
-prog:[['8 h','Départ en bateau vers la réserve naturelle des îles Daymaniyat.'],['Matinée','Deux ou trois arrêts snorkeling : tortues, raies, poissons-perroquets et récifs de coraux, souvent des dauphins sur la route.'],['Midi','Pause sur une plage de sable blanc de l\'archipel.'],['Après-midi','Retour vers 14 h, sieste et piscine.'],['Soir','Dîner à Mascate.']],
-acts:['Îles Daymaniyat','Snorkeling avec les tortues','Dauphins en mer'],
-food:[['Restaurants de la marina Al Mouj','après le retour en bateau'],['Kargeen Caffe','si vous ne l\'avez pas fait le 27']],
-stay:{n:'Même hôtel à Mascate',o:[]},
-tips:['Réserver l\'excursion à l\'avance auprès d\'un opérateur agréé (permis de la réserve inclus).','Crème solaire minérale (protège le corail) et tee-shirt anti-UV.','Mer parfois agitée en hiver : la sortie peut être décalée au 4 janvier.'],
-maps:['Daymaniyat Islands','Al Mouj Marina Muscat']},
+{d:'2027-01-03',w:'Dimanche',t:'Lever de soleil sur la montagne verte',p:'Jebel Akhdar · à définir',sc:'canyon',
+dr:'Descente avec le guide vers Nizwa : 1 h. Récupération de la voiture.',
+prog:[['6 h 45','Lever du soleil au bord du canyon.'],['Matinée','Seconde randonnée avec le guide, à choisir ensemble selon la forme.'],['Midi','Descente vers Nizwa, récupération de la voiture.'],['Après-midi','Repos à Nizwa, ou route directe vers Mascate (1 h 45) pour gagner une demi-journée au bord de la mer.']],
+acts:['Lever du soleil au Jebel Akhdar','Randonnée avec le guide'],
+food:[['Petit-déjeuner avec vue','à l\'hôtel sur la montagne'],['Bin Ateeq Nizwa','si vous dormez à Nizwa']],
+stay:{n:'À définir : Nizwa ou Mascate',o:[]},
+tips:['Demander au guide la randonnée la plus adaptée en janvier ; prévoir de l\'eau et une couche chaude.'],
+maps:['Jebel Akhdar','Nizwa']},
 
-{d:'2027-01-04',w:'Lundi',t:'Criques cachées et dernier soir',p:'Mascate',sc:'city',
-dr:'Mascate → Bandar Khayran : 40 min. Retour vers Mutrah : 40 min.',
-prog:[['Matinée','Bateau ou kayak dans les criques de Bandar Khayran, eau calme et transparente, snorkeling.'],['Midi','Plage de Qantab ou de Yiti.'],['Fin de journée','Dernier tour au souk de Mutrah : encens, frankincense, khanjar miniature, dattes.'],['Soir','Dîner d\'adieu sur la corniche.']],
-acts:['Bandar Khayran','Plage de Qantab','Souk de Mutrah'],
-food:[['Bait Al Luban','pour finir là où tout a commencé'],['Marché aux poissons de Mutrah','à voir le matin, pour l\'ambiance']],
-stay:{n:'Même hôtel à Mascate',o:[]},
-tips:['Faire les valises la veille si le vol est tôt le 5.','Pour l\'encens, choisir le frankincense « hojari » blanc-vert, le plus réputé.'],
-maps:['Bandar Khayran','Qantab Beach','Yiti Beach','Mutrah Souq','Mutrah Fish Market']},
+{d:'2027-01-04',w:'Lundi',t:'Retour à Mascate et dernier soir',p:'Mascate',sc:'city',
+dr:'Nizwa → Mascate : 1 h 45 (165 km, autoroute).',
+prog:[['Matinée','Route vers Mascate.'],['Midi','Déjeuner à Madinat Sultan Qaboos.'],['Après-midi','Vieux Mascate : palais Al Alam, forts portugais Jalali et Mirani, musée Bait Al Zubair. Ou plage de Qurum.'],['Fin de journée','Dernier tour au souk de Mutrah : encens, frankincense, dattes.'],['Soir','Dîner d\'adieu sur la corniche.']],
+acts:['Palais Al Alam','Musée Bait Al Zubair','Souk de Mutrah'],
+food:[['Bait Al Luban','pour finir là où tout a commencé'],['Kargeen Caffe','si vous ne l\'avez pas fait le 27']],
+stay:{n:'Mascate · à réserver, 1 nuit (4 janv.)',o:[['Crowne Plaza Muscat','vous connaissez déjà'],['Hôtel près de Mutrah','pratique pour le souk et la corniche à pied']]},
+tips:['Pour l\'encens, choisir le frankincense « hojari » blanc-vert, le plus réputé.','Faire les valises le soir : départ de l\'hôtel vers 10 h 30 le lendemain.'],
+maps:['Al Alam Palace','Bait Al Zubair Museum','Mutrah Souq','Bait Al Luban Muscat']},
 
 {d:'2027-01-05',fl:'Vol WY 131 · départ Mascate 14 h 45 → arrivée Paris CDG 19 h 35',w:'Mardi',t:'Départ',p:'Mascate',sc:'plane',
 dr:'Hôtel → aéroport : 20 à 40 min selon le quartier. Vol WY 131 à 14 h 45, arrivée à Paris à 19 h 35.',
-prog:[['Matinée','Petit-déjeuner tranquille et dernière baignade.'],['10 h 30','Départ de l\'hôtel, plein d\'essence.'],['11 h 15','Restitution de la voiture au comptoir Avis de l\'aéroport.'],['11 h 45','Enregistrement, 3 h avant le vol.'],['14 h 45','Décollage du vol WY 131, arrivée à Paris à 19 h 35.']],
-acts:['Retour du véhicule'],
+prog:[['Matinée','Petit-déjeuner tranquille et dernière baignade.'],['10 h 30','Départ de l\'hôtel, plein d\'essence.'],['11 h','Restitution de la voiture au comptoir Avis de l\'aéroport.'],['11 h 45','Enregistrement, 3 h avant le vol.'],['14 h 45','Décollage du vol WY 131, arrivée à Paris à 19 h 35.']],
+acts:['Retour de la voiture'],
 food:[['Petit-déjeuner à l\'hôtel','avant la route de l\'aéroport']],
 stay:{n:'Pas de nuit',o:[]},
-tips:['Faire le plein et laver la voiture si le loueur l\'exige.','Garder une tenue chaude pour l\'arrivée en France.'],
+tips:['Faire le plein et vérifier l\'état de la voiture avec l\'agent Avis.','Garder une tenue chaude pour l\'arrivée en France.'],
 maps:['Muscat International Airport']}
 ];
 
@@ -499,21 +500,21 @@ ${x.fl?`<a class="flb" href="#vols">✈ ${x.fl}</a>`:''}<div class="drive">${car
 <h4>Programme</h4><ul class="prog">${x.prog.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul>
 <div class="cols"><div><h4>À ne pas manquer</h4><ul class="list">${x.acts.map(a=>`<li>${a}</li>`).join('')}</ul></div>
 <div><h4>Où manger</h4><ul class="list food">${x.food.map(([a,b])=>`<li>${a} <span>– ${b}</span></li>`).join('')}</ul></div></div>
-<div class="stay"><h4>Hébergement · ${x.stay.n}</h4>${x.stay.o.length?`<ul class="list stay">${x.stay.o.map(([a,b])=>`<li><a href="${gm(a+' Oman')}" target="_blank" rel="noopener">${a}</a> <span>– ${b}</span></li>`).join('')}</ul>`:''}</div>
+<div class="stay"><h4>Hébergement · ${x.stay.n}</h4>${x.stay.o.length?`<ul class="list stay">${x.stay.o.map(([a,b,u])=>`<li><a href="${u||gm(a+' Oman')}" target="_blank" rel="noopener">${a}</a> <span>– ${b}</span></li>`).join('')}</ul>`:''}</div>
 <h4>Conseils</h4><ul class="list tips">${x.tips.map(a=>`<li>${a}</li>`).join('')}</ul>
 <h4>Sur la carte</h4><div class="maps">${x.maps.map(m=>`<a href="${gm(m+', Oman')}" target="_blank" rel="noopener">${pin}${esc(m)}</a>`).join('')}</div>
 </div></article>`}).join('');
 
 /* --- loop schematic --- */
-const P=[['Mascate',300,90,'2 + 3 nuits'],['Sur & Fins',550,250,'2 nuits'],['Nizwa',230,300,'1 nuit'],['Jebel Akhdar',270,200,'1 nuit'],['Jebel Shams',100,230,'1 nuit']];
+const P=[['Mascate',300,90,'2 nuits + 1'],['Fins & Tiwi',550,250,'2 nuits, Airbnb'],['Nizwa',190,300,'à définir'],['Jebel Akhdar',150,190,'avec guide']];
 const ls=document.getElementById('loopsvg');
-const path='M300 90 C420 80 510 130 550 250 C480 330 340 340 230 300 C230 260 250 230 270 200 C220 190 150 200 100 230 C110 150 200 100 300 90';
+const path='M300 90 C420 80 510 130 550 250 C480 330 320 340 190 300 C160 270 150 230 150 190 C170 140 220 100 300 90';
 ls.innerHTML=`<path d="M10 40 C200 20 420 10 630 60 V20 H10Z" fill="var(--w1)" opacity=".18"/><path d="M380 10 C480 30 560 90 630 170 V0 H380Z" fill="var(--w1)" opacity=".18"/><text x="520" y="70" font-size="15" fill="var(--sea)" font-style="italic" font-family="Cormorant,serif">mer d'Oman</text><path d="${path}" fill="none" stroke="var(--sea)" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>`+
-[['Hajar',430,190],['Hajar',390,250]].map(([t,x,y])=>`<path d="M${x-40} ${y+10} l20 -22 12 10 14 -18 22 30z" fill="var(--m2)" opacity=".55"/>`).join('')+
+[['Hajar',330,200],['Hajar',400,250]].map(([t,x,y])=>`<path d="M${x-40} ${y+10} l20 -22 12 10 14 -18 22 30z" fill="var(--m2)" opacity=".55"/>`).join('')+
 P.map(([n,x,y,s],i)=>{const up=i===0,ty=up?y-36:y+36;return `<circle cx="${x}" cy="${y}" r="11" fill="var(--card)" stroke="var(--sea)" stroke-width="3"/><circle cx="${x}" cy="${y}" r="4" fill="var(--teal)"/><text x="${x}" y="${ty}" text-anchor="middle" font-family="Cormorant,serif" font-weight="600" font-size="24" fill="var(--ink)" paint-order="stroke" stroke="var(--sand)" stroke-width="6">${n}</text><text x="${x}" y="${ty+(up?-24:20)}" text-anchor="middle" font-size="14" fill="var(--mute)" paint-order="stroke" stroke="var(--sand)" stroke-width="5">${s}</text>`}).join('')+
 `<text x="320" y="405" text-anchor="middle" font-size="13" fill="var(--mute)">Schéma, sans échelle</text>`;
-const ST=[['26–27 déc.','Mascate',2],['28–29 déc.','Sur & Fins',2],['30 déc.','Nizwa',1],['31 déc.','Jebel Akhdar',1],['1er janv.','Jebel Shams',1],['2–4 janv.','Mascate',3],['5 janv.','Vol retour',0]];
-document.getElementById('stages').innerHTML=ST.map(([d,p,n])=>`<li><span class="d">${d}</span><span class="p">${p}</span><span class="n">${'<i></i>'.repeat(n)}<em>${n?n+(n>1?' nuits':' nuit'):'14 h 45'}</em></span></li>`).join('');
+const ST=[['26–27 déc.','Mascate',2,'Crowne Plaza'],['28–29 déc.','Fins & Tiwi',2,'Airbnb'],['30 déc.–1er janv.','Sur & Nizwa',3,'à définir'],['2–3 janv.','Jebel Akhdar',2,'avec guide, à définir'],['4 janv.','Mascate',1,'à réserver'],['5 janv.','Vol retour',0,'14 h 45']];
+document.getElementById('stages').innerHTML=ST.map(([d,p,n,l])=>`<li><span class="d">${d}</span><span class="p">${p}</span><span class="n">${'<i></i>'.repeat(n)}<em>${l}</em></span></li>`).join('');
 
 /* --- countdown --- */
 const takeoff=new Date('2026-12-25T21:10:00+01:00'),start=new Date('2026-12-26T00:00:00+04:00'),end=new Date('2027-01-05T19:35:00+01:00');
@@ -525,7 +526,7 @@ else{$('cdLabel').textContent='Le voyage est terminé';$('cd').innerHTML='<div><
 const timer=setInterval(tick,1000);tick();
 
 /* --- checklists --- */
-const C1=['Enregistrement vol aller (dès le 23 déc. au soir)','Enregistrement vol retour (dès le 3 janv.)','Avis : passer la voiture en catégorie 4×4','Avis : avancer le retour du 5 janv. de 14 h à 11 h','Hôtel à Mascate, 26–28 déc.','Hébergement à Sur ou Ras Al Hadd, 28–30 déc.','Hébergement à Nizwa, 30 déc.','Hôtel au Jebel Akhdar + dîner du réveillon','Hôtel au Jebel Shams, 1er janv.','Hôtel à Mascate, 2–5 janv.','Visite des tortues à Ras Al Jinz','Excursion snorkeling aux Daymaniyat','Assurance voyage','Permis de conduire (et permis international)'];
+const C1=['Enregistrement vol aller (dès le 23 déc. au soir)','Enregistrement vol retour (dès le 3 janv.)','Avis : avancer le retour du 5 janv. de 14 h à 11 h','Crowne Plaza Mascate, 26–28 déc. (réservé)','Airbnb Fins / Tiwi, 28–30 déc. (réservé)','Excursion snorkeling aux Daymaniyat, 27 déc.','Visite des tortues à Ras Al Jinz','Hébergements du 30 déc. au 3 janv.','Dîner du réveillon, 31 déc.','Guide pour le Jebel Akhdar, 2–3 janv.','Parking pour la voiture à Nizwa','Hôtel à Mascate, 4 janv.','Assurance voyage','Permis de conduire (et permis international)'];
 const C2=['Passeports valides plus de 6 mois','Maillots et tee-shirts anti-UV','Chaussures d\'eau','Masques et tubas','Sac étanche','Chaussures de randonnée','Doudoune légère et bonnet','Tenues couvrantes et foulard','Crème solaire minérale','Lampe frontale','Adaptateur prise type G (britannique)','Gourdes'];
 let saved={};try{saved=JSON.parse(localStorage.getItem('oman-checks')||'{}')}catch(e){}
 const draw=(el,arr,k,bar)=>{el.innerHTML=arr.map((t,i)=>`<li><label><input type="checkbox" id="${k}-${i}" ${saved[k+'-'+i]?'checked':''}><span>${t}</span></label></li>`).join('');const up=()=>{const n=arr.filter((_,i)=>saved[k+'-'+i]).length;$(bar).style.width=(n/arr.length*100)+'%'};up();
