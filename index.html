@@ -38,6 +38,7 @@ nav a:hover,nav a:focus-visible{background:var(--sand)}
 :root[data-theme=dark] .hero h1{color:#f4ecd8}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero h1{color:#f4ecd8}}
 .hero .sub{font-size:clamp(17px,2vw,21px);margin:16px 0 0;font-weight:500}
+.hero .fl{margin:6px 0 0;font-size:15px;opacity:.85}
 .hero .names{font-family:Cormorant,serif;font-style:italic;font-size:clamp(22px,2.6vw,30px);margin-top:6px}
 .intro{background:var(--seaD);color:#f3ead8}
 .intro .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
@@ -113,6 +114,7 @@ nav a:hover,nav a:focus-visible{background:var(--sand)}
 .pc{background:var(--card);border-radius:18px;padding:22px}
 .pc h3{font-size:28px;margin-bottom:10px}
 .pc p,.pc ul{margin:0 0 8px}
+.fly{border-bottom:1px solid var(--line);padding:6px 0 12px;margin-bottom:8px}.fly b{display:block;color:var(--sea)}.fly span{font-size:14px;color:var(--mute);display:block}.fly strong{font-family:Cormorant,serif;font-size:26px;font-weight:600}
 .big{display:flex;gap:18px;flex-wrap:wrap;margin:6px 0 10px}
 .big b{font-family:Cormorant,serif;font-size:44px;font-weight:600;color:var(--sea);line-height:1}
 .big span{display:block;font-size:14px;color:var(--mute)}
@@ -181,6 +183,7 @@ footer p{margin:10px auto 0;max-width:56ch}
 <div class="txt rise">
 <h1>Oman – Notre aventure à deux</h1>
 <p class="sub">Du samedi 26 décembre 2026 au mardi 5 janvier 2027</p>
+<p class="fl">Vol WY 132 · Paris 25 déc. 21 h 10 → Mascate 07 h 10</p>
 <p class="names">Jordane &amp; Kaïna</p>
 </div>
 </header>
@@ -188,7 +191,7 @@ footer p{margin:10px auto 0;max-width:56ch}
 <section class="band intro">
 <div class="wrap">
 <div>
-<p id="cdLabel" style="margin:0 0 10px;color:#c6d6db">Départ dans</p>
+<p id="cdLabel" style="margin:0 0 10px;color:#c6d6db">Décollage de Paris dans</p>
 <div class="count" id="cd" aria-live="polite">
 <div><strong id="cdD">–</strong><span>jours</span></div>
 <div><strong id="cdH">–</strong><span>heures</span></div>
@@ -230,6 +233,12 @@ footer p{margin:10px auto 0;max-width:56ch}
 <div class="wrap">
 <div class="head"><h2>Pratique</h2><p>L'essentiel à savoir et à préparer avant le départ.</p></div>
 <div class="pgrid">
+<div class="pc">
+<h3>Nos vols</h3>
+<div class="fly"><b>Aller · WY 132</b><span>Vendredi 25 décembre</span><div><strong>21 h 10</strong> Paris CDG → <strong>07 h 10</strong> Mascate, le 26</div><span>7 h de vol, direct</span></div>
+<div class="fly"><b>Retour · WY 131</b><span>Mardi 5 janvier</span><div><strong>14 h 45</strong> Mascate → <strong>19 h 35</strong> Paris CDG</div><span>7 h 50 de vol, direct</span></div>
+<p class="note">Enregistrement en ligne 48 h avant chaque vol : le 23 décembre au soir et le 3 janvier après-midi.</p>
+</div>
 <div class="pc">
 <h3>Météo fin décembre</h3>
 <div class="big"><div><b>≈ 26°</b><span>journée sur la côte</span></div><div><b>≈ 24°</b><span>eau de mer</span></div><div><b>5–15°</b><span>montagnes, nuit/jour</span></div></div>
@@ -301,13 +310,13 @@ const scene=(k,i)=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid sli
 
 /* --- days --- */
 const D=[
-{d:'2026-12-26',w:'Samedi',t:'Arrivée et premier coucher de soleil',p:'Mascate',sc:'plane',
-dr:'Aéroport → corniche de Mutrah : environ 30 min (35 km). Retrait du 4×4 à l\'aéroport.',
-prog:[['Arrivée','Récupération de la voiture de location, achat d\'une carte SIM locale (Omantel ou Ooredoo) dans le hall des arrivées.'],['Après-midi','Installation à l\'hôtel, pause piscine ou plage.'],['Fin de journée','Balade sur la corniche de Mutrah au coucher du soleil, le port, les dhows et les montagnes rousses derrière.'],['Soir','Plongée dans le souk de Mutrah (encens, lampes, argent) puis premier dîner omanais.']],
+{d:'2026-12-26',w:'Samedi',t:'Atterrissage et premier coucher de soleil',p:'Mascate',sc:'plane',
+dr:'Vol WY 132 parti de Paris la veille à 21 h 10, arrivée à 07 h 10. Aéroport → corniche de Mutrah : environ 30 min (35 km).',
+prog:[['07 h 10','Atterrissage du vol WY 132. Passeport, bagages.'],['8 h 30','Retrait du 4×4 et achat d\'une carte SIM locale (Omantel ou Ooredoo) dans le hall des arrivées.'],['9 h 30','Petit-déjeuner, dépôt des bagages à l\'hôtel.'],['Midi','Grasse matinée rattrapée : sieste, piscine ou plage après la nuit en avion.'],['Fin de journée','Balade sur la corniche de Mutrah au coucher du soleil, le port, les dhows et les montagnes rousses derrière.'],['Soir','Plongée dans le souk de Mutrah (encens, lampes, argent) puis premier dîner omanais.']],
 acts:['Corniche de Mutrah','Souk de Mutrah','Fort de Mutrah vu depuis le port'],
 food:[['Bait Al Luban','cuisine omanaise sur la corniche de Mutrah, terrasse face au port'],['Marchands de karak et de shawarma','le long de la corniche, pour grignoter']],
 stay:{n:'Mascate, 2 nuits (26 et 27 déc.)',o:[['Al Bustan Palace, a Ritz-Carlton Hotel','palais face à une crique, entre la vieille ville et les plages'],['Shangri-La Barr Al Jissah','trois hôtels sur une baie, plage et snorkeling'],['Hôtel près de Mutrah','pratique pour la corniche et le souk à pied']]},
-tips:['Demander un 4×4 confirmé par écrit au loueur (indispensable pour le Jebel Akhdar).','Le souk est plus animé après 17 h ; il ferme en partie en milieu de journée.'],
+tips:['Nuit courte dans l\'avion : demander un early check-in à l\'hôtel, ou réserver la chambre dès la nuit du 25 pour l\'avoir à l\'arrivée.','Demander un 4×4 confirmé par écrit au loueur (indispensable pour le Jebel Akhdar).','Le souk est plus animé après 17 h ; il ferme en partie en milieu de journée.'],
 maps:['Muscat International Airport','Mutrah Corniche','Mutrah Souq','Bait Al Luban Muscat']},
 
 {d:'2026-12-27',w:'Dimanche',t:'La Grande Mosquée et le vieux Mascate',p:'Mascate',sc:'mosque',
@@ -392,8 +401,8 @@ tips:['Faire les valises la veille si le vol est tôt le 5.','Pour l\'encens, ch
 maps:['Bandar Khayran','Qantab Beach','Yiti Beach','Mutrah Souq','Mutrah Fish Market']},
 
 {d:'2027-01-05',w:'Mardi',t:'Départ',p:'Mascate',sc:'plane',
-dr:'Hôtel → aéroport : 20 à 40 min selon le quartier. Prévoir le retour du véhicule.',
-prog:[['Matinée','Dernière baignade si le temps le permet.'],['Départ','Restitution du 4×4 à l\'aéroport, arriver 3 h avant le vol.']],
+dr:'Hôtel → aéroport : 20 à 40 min selon le quartier. Vol WY 131 à 14 h 45, arrivée à Paris à 19 h 35.',
+prog:[['Matinée','Petit-déjeuner tranquille et dernière baignade.'],['10 h 30','Départ de l\'hôtel, plein d\'essence.'],['11 h 15','Restitution du 4×4 à l\'aéroport.'],['11 h 45','Enregistrement, 3 h avant le vol.'],['14 h 45','Décollage du vol WY 131, arrivée à Paris à 19 h 35.']],
 acts:['Retour du véhicule'],
 food:[['Petit-déjeuner à l\'hôtel','avant la route de l\'aéroport']],
 stay:{n:'Pas de nuit',o:[]},
@@ -427,20 +436,20 @@ ls.innerHTML=`<path d="M10 40 C200 20 420 10 630 60 V20 H10Z" fill="var(--w1)" o
 [['Hajar',430,190],['Hajar',390,250]].map(([t,x,y])=>`<path d="M${x-40} ${y+10} l20 -22 12 10 14 -18 22 30z" fill="var(--m2)" opacity=".55"/>`).join('')+
 P.map(([n,x,y,s],i)=>{const up=i===0,ty=up?y-36:y+36;return `<circle cx="${x}" cy="${y}" r="11" fill="var(--card)" stroke="var(--sea)" stroke-width="3"/><circle cx="${x}" cy="${y}" r="4" fill="var(--teal)"/><text x="${x}" y="${ty}" text-anchor="middle" font-family="Cormorant,serif" font-weight="600" font-size="24" fill="var(--ink)" paint-order="stroke" stroke="var(--sand)" stroke-width="6">${n}</text><text x="${x}" y="${ty+(up?-24:20)}" text-anchor="middle" font-size="14" fill="var(--mute)" paint-order="stroke" stroke="var(--sand)" stroke-width="5">${s}</text>`}).join('')+
 `<text x="320" y="405" text-anchor="middle" font-size="13" fill="var(--mute)">Schéma, sans échelle</text>`;
-const ST=[['26–27 déc.','Mascate',2],['28–29 déc.','Sur & Fins',2],['30 déc.','Nizwa',1],['31 déc.','Jebel Akhdar',1],['1er janv.','Jebel Shams',1],['2–4 janv.','Mascate',3],['5 janv.','Départ',0]];
-document.getElementById('stages').innerHTML=ST.map(([d,p,n])=>`<li><span class="d">${d}</span><span class="p">${p}</span><span class="n">${'<i></i>'.repeat(n)}<em>${n?n+(n>1?' nuits':' nuit'):'vol retour'}</em></span></li>`).join('');
+const ST=[['26–27 déc.','Mascate',2],['28–29 déc.','Sur & Fins',2],['30 déc.','Nizwa',1],['31 déc.','Jebel Akhdar',1],['1er janv.','Jebel Shams',1],['2–4 janv.','Mascate',3],['5 janv.','Vol retour',0]];
+document.getElementById('stages').innerHTML=ST.map(([d,p,n])=>`<li><span class="d">${d}</span><span class="p">${p}</span><span class="n">${'<i></i>'.repeat(n)}<em>${n?n+(n>1?' nuits':' nuit'):'14 h 45'}</em></span></li>`).join('');
 
 /* --- countdown --- */
-const start=new Date('2026-12-26T00:00:00+04:00'),end=new Date('2027-01-06T00:00:00+04:00');
+const takeoff=new Date('2026-12-25T21:10:00+01:00'),start=new Date('2026-12-26T00:00:00+04:00'),end=new Date('2027-01-05T19:35:00+01:00');
 const $=id=>document.getElementById(id);
 const tick=()=>{const t=Date.now();
-if(t<start){let s=Math.floor((start-t)/1000);$('cdD').textContent=Math.floor(s/86400);$('cdH').textContent=Math.floor(s%86400/3600);$('cdM').textContent=Math.floor(s%3600/60);$('cdS').textContent=s%60;}
-else if(t<end){const i=Math.min(D.length,Math.floor((t-start)/864e5)+1);$('cdLabel').textContent='Nous y sommes';$('cd').innerHTML=`<div><strong>J${i}</strong><span>sur 11</span></div><div style="text-align:left;align-self:center"><a class="btn" style="margin:0" href="#jour-${i}">Le programme du jour →</a></div>`;clearInterval(timer)}
+if(t<takeoff){let s=Math.floor((takeoff-t)/1000);$('cdD').textContent=Math.floor(s/86400);$('cdH').textContent=Math.floor(s%86400/3600);$('cdM').textContent=Math.floor(s%3600/60);$('cdS').textContent=s%60;}
+else if(t<end){const i=Math.max(1,Math.min(D.length,Math.floor((t-start)/864e5)+1));$('cdLabel').textContent='Nous y sommes';$('cd').innerHTML=`<div><strong>J${i}</strong><span>sur 11</span></div><div style="text-align:left;align-self:center"><a class="btn" style="margin:0" href="#jour-${i}">Le programme du jour →</a></div>`;clearInterval(timer)}
 else{$('cdLabel').textContent='Le voyage est terminé';$('cd').innerHTML='<div><strong>♥</strong><span>des souvenirs plein la tête</span></div>';clearInterval(timer)}};
 const timer=setInterval(tick,1000);tick();
 
 /* --- checklists --- */
-const C1=['Location du 4×4 (confirmé par écrit)','Hôtel à Mascate, 26–28 déc.','Hébergement à Sur ou Ras Al Hadd, 28–30 déc.','Hébergement à Nizwa, 30 déc.','Hôtel au Jebel Akhdar + dîner du réveillon','Hôtel au Jebel Shams, 1er janv.','Hôtel à Mascate, 2–5 janv.','Visite des tortues à Ras Al Jinz','Excursion snorkeling aux Daymaniyat','Assurance voyage','Permis de conduire (et permis international)'];
+const C1=['Enregistrement vol aller (dès le 23 déc. au soir)','Enregistrement vol retour (dès le 3 janv.)','Location du 4×4 (confirmé par écrit)','Hôtel à Mascate, 26–28 déc.','Hébergement à Sur ou Ras Al Hadd, 28–30 déc.','Hébergement à Nizwa, 30 déc.','Hôtel au Jebel Akhdar + dîner du réveillon','Hôtel au Jebel Shams, 1er janv.','Hôtel à Mascate, 2–5 janv.','Visite des tortues à Ras Al Jinz','Excursion snorkeling aux Daymaniyat','Assurance voyage','Permis de conduire (et permis international)'];
 const C2=['Passeports valides plus de 6 mois','Maillots et tee-shirts anti-UV','Chaussures d\'eau','Masques et tubas','Sac étanche','Chaussures de randonnée','Doudoune légère et bonnet','Tenues couvrantes et foulard','Crème solaire minérale','Lampe frontale','Adaptateur prise type G (britannique)','Gourdes'];
 let saved={};try{saved=JSON.parse(localStorage.getItem('oman-checks')||'{}')}catch(e){}
 const draw=(el,arr,k,bar)=>{el.innerHTML=arr.map((t,i)=>`<li><label><input type="checkbox" id="${k}-${i}" ${saved[k+'-'+i]?'checked':''}><span>${t}</span></label></li>`).join('');const up=()=>{const n=arr.filter((_,i)=>saved[k+'-'+i]).length;$(bar).style.width=(n/arr.length*100)+'%'};up();
